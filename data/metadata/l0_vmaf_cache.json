@@ -1,0 +1,4004 @@
+{
+  "entries": {
+    "oUPSHqeZ_II": {
+      "signature": {
+        "size": 4438861,
+        "mtime_ns": 1781971889766732800
+      },
+      "l0_vmaf": 97.373435,
+      "l0_metric": "vmaf"
+    },
+    "gymnast_video": {
+      "signature": {
+        "size": 2631778,
+        "mtime_ns": 1781971290473452600
+      },
+      "l0_vmaf": 99.024834,
+      "l0_metric": "vmaf"
+    },
+    "iSXwnUZimHI": {
+      "signature": {
+        "size": 6238963,
+        "mtime_ns": 1781971301221341400
+      },
+      "l0_vmaf": 98.610586,
+      "l0_metric": "vmaf"
+    },
+    "BQkZzDHzvIo": {
+      "signature": {
+        "size": 2628288,
+        "mtime_ns": 1781970917787646300
+      },
+      "l0_vmaf": 94.720165,
+      "l0_metric": "vmaf"
+    },
+    "PFYSOA5skiY": {
+      "signature": {
+        "size": 8937696,
+        "mtime_ns": 1781971002513248800
+      },
+      "l0_vmaf": 95.468807,
+      "l0_metric": "vmaf"
+    },
+    "9ce9f7a771e8688d5bae065cc7339584c4a41cb36c4e599d6b88563e29a739fc": {
+      "signature": {
+        "size": 9110005,
+        "mtime_ns": 1781970819627219500
+      },
+      "l0_vmaf": 87.071619,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-aerial-view-of-an-arid-landscape-during-sunset-41366": {
+      "signature": {
+        "size": 9384283,
+        "mtime_ns": 1781971417649288000
+      },
+      "l0_vmaf": 96.518351,
+      "l0_metric": "vmaf"
+    },
+    "MjcKoAXbkdg": {
+      "signature": {
+        "size": 12546552,
+        "mtime_ns": 1781970998391042500
+      },
+      "l0_vmaf": 98.309876,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-waves-on-the-sand-of-a-sunny-beach-44400": {
+      "signature": {
+        "size": 46650208,
+        "mtime_ns": 1781971894481117900
+      },
+      "l0_vmaf": 98.485241,
+      "l0_metric": "vmaf"
+    },
+    "darxxzyUo7k": {
+      "signature": {
+        "size": 2691057,
+        "mtime_ns": 1781971260437077700
+      },
+      "l0_vmaf": 96.76473,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-sky-view-with-sun-and-clouds-in-a-timelapse-50160": {
+      "signature": {
+        "size": 20266387,
+        "mtime_ns": 1781971735882095800
+      },
+      "l0_vmaf": 98.359515,
+      "l0_metric": "vmaf"
+    },
+    "_RbAKwlyHOs": {
+      "signature": {
+        "size": 4026976,
+        "mtime_ns": 1781971078866191800
+      },
+      "l0_vmaf": 94.672522,
+      "l0_metric": "vmaf"
+    },
+    "385c329b195b1506a1a3552f62c04e702bb91d1edb28d7862148af28162ef01a": {
+      "signature": {
+        "size": 24156272,
+        "mtime_ns": 1781970572945272200
+      },
+      "l0_vmaf": 95.450275,
+      "l0_metric": "vmaf"
+    },
+    "man_silhouette": {
+      "signature": {
+        "size": 3262996,
+        "mtime_ns": 1781971319186429600
+      },
+      "l0_vmaf": 95.579823,
+      "l0_metric": "vmaf"
+    },
+    "469b4ed084ec5a9db0c725ed295d6bd098b24adfb571d17611315459dbf834b5": {
+      "signature": {
+        "size": 8896862,
+        "mtime_ns": 1781970648502520400
+      },
+      "l0_vmaf": 96.516957,
+      "l0_metric": "vmaf"
+    },
+    "9c1a2cd53955b4b5ce2e82c6aa670d35580dc17b63e3c517528fabe4db620a75": {
+      "signature": {
+        "size": 17631714,
+        "mtime_ns": 1781970821772938000
+      },
+      "l0_vmaf": 89.939642,
+      "l0_metric": "vmaf"
+    },
+    "Bbp-cdBWg0k": {
+      "signature": {
+        "size": 1812063,
+        "mtime_ns": 1781970920439360700
+      },
+      "l0_vmaf": 95.295246,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-sky-view-from-underwater-4466": {
+      "signature": {
+        "size": 58744577,
+        "mtime_ns": 1781971748893716600
+      },
+      "l0_vmaf": 99.940752,
+      "l0_metric": "vmaf"
+    },
+    "cloud_and_blue_sky": {
+      "signature": {
+        "size": 5971351,
+        "mtime_ns": 1781971209589884600
+      },
+      "l0_vmaf": 95.403099,
+      "l0_metric": "vmaf"
+    },
+    "0434801a5417721bbcd97994cc082dd4eb90f2af1ca9fb8eb013c3bbfdcb3db6": {
+      "signature": {
+        "size": 5445901,
+        "mtime_ns": 1781969509631416400
+      },
+      "l0_vmaf": 96.773214,
+      "l0_metric": "vmaf"
+    },
+    "7vxJWUYNmP4": {
+      "signature": {
+        "size": 8660327,
+        "mtime_ns": 1781970762281769100
+      },
+      "l0_vmaf": 96.420409,
+      "l0_metric": "vmaf"
+    },
+    "678fed811da6db01b8af1f19ac1bce1af776532efd050f7d688834b1b80c6f68": {
+      "signature": {
+        "size": 34743490,
+        "mtime_ns": 1781970757549394000
+      },
+      "l0_vmaf": 96.209167,
+      "l0_metric": "vmaf"
+    },
+    "96c8bbfb4cdcbea58a49d4029ec2170eb9d8300070d4d6df4079246211229cab": {
+      "signature": {
+        "size": 14148027,
+        "mtime_ns": 1781970770919340900
+      },
+      "l0_vmaf": 98.196726,
+      "l0_metric": "vmaf"
+    },
+    "CRuQDzZwWpk": {
+      "signature": {
+        "size": 19439316,
+        "mtime_ns": 1781970951887594100
+      },
+      "l0_vmaf": 96.677198,
+      "l0_metric": "vmaf"
+    },
+    "SiHWyzSHB8Q": {
+      "signature": {
+        "size": 35105388,
+        "mtime_ns": 1781971040343684400
+      },
+      "l0_vmaf": 99.944318,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-woman-standing-on-a-deck-1125": {
+      "signature": {
+        "size": 9272016,
+        "mtime_ns": 1781971884969513800
+      },
+      "l0_vmaf": 97.982151,
+      "l0_metric": "vmaf"
+    },
+    "0ebfa2964481a4418d13fb95623d9ffb5e2ffa5f1d4727b8d6a2707216daa916": {
+      "signature": {
+        "size": 17168863,
+        "mtime_ns": 1781969814764711200
+      },
+      "l0_vmaf": 96.767408,
+      "l0_metric": "vmaf"
+    },
+    "031ef11c17cf94ac31dc21101f268b632eede43293e568e2d1ea24a42dfbddea": {
+      "signature": {
+        "size": 10754270,
+        "mtime_ns": 1781969430497401000
+      },
+      "l0_vmaf": 96.754139,
+      "l0_metric": "vmaf"
+    },
+    "1e5cd1c1-7023-4800-b743-16a9c2753ac2": {
+      "signature": {
+        "size": 41821016,
+        "mtime_ns": 1781970306608179800
+      },
+      "l0_vmaf": 98.121018,
+      "l0_metric": "vmaf"
+    },
+    "09d7312219ac107b323218839f4823a975d39f182b0d7fb5f7f8b63730e2b52b": {
+      "signature": {
+        "size": 65145666,
+        "mtime_ns": 1781969872909346300
+      },
+      "l0_vmaf": 94.456597,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-plain-with-a-lake-surrounded-by-large-sunny-mountains-21579": {
+      "signature": {
+        "size": 12757015,
+        "mtime_ns": 1781971631136592600
+      },
+      "l0_vmaf": 95.414333,
+      "l0_metric": "vmaf"
+    },
+    "23861471c33932cc17a080e5ba7acf6d360af529d95786929f8a401c6c3c9870": {
+      "signature": {
+        "size": 27665565,
+        "mtime_ns": 1781970378572989100
+      },
+      "l0_vmaf": 95.476847,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-natural-landscape-in-an-aerial-view-44627": {
+      "signature": {
+        "size": 16083211,
+        "mtime_ns": 1781971599071091700
+      },
+      "l0_vmaf": 93.755136,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-view-of-the-turquoise-blue-sea-from-a-sunny-beach-42497": {
+      "signature": {
+        "size": 28844096,
+        "mtime_ns": 1781971861707806200
+      },
+      "l0_vmaf": 98.983791,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-sunset-in-the-savanna-through-a-tree-5278": {
+      "signature": {
+        "size": 17648568,
+        "mtime_ns": 1781971746222646700
+      },
+      "l0_vmaf": 95.224076,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-hill-in-the-middle-of-a-mountain-range-3877": {
+      "signature": {
+        "size": 13107626,
+        "mtime_ns": 1781971552941665000
+      },
+      "l0_vmaf": 96.000895,
+      "l0_metric": "vmaf"
+    },
+    "YNX1G5tba1Q": {
+      "signature": {
+        "size": 23805129,
+        "mtime_ns": 1781971101632094200
+      },
+      "l0_vmaf": 99.867379,
+      "l0_metric": "vmaf"
+    },
+    "yD2DRZj0yNg": {
+      "signature": {
+        "size": 40762734,
+        "mtime_ns": 1781971963831507100
+      },
+      "l0_vmaf": 98.170075,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-harvest-fields-on-a-cloudy-day-2127": {
+      "signature": {
+        "size": 17159771,
+        "mtime_ns": 1781971563794936100
+      },
+      "l0_vmaf": 96.294676,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-detailed-view-of-the-dry-herbs-of-a-desert-5028": {
+      "signature": {
+        "size": 39237813,
+        "mtime_ns": 1781971462904257400
+      },
+      "l0_vmaf": 97.843827,
+      "l0_metric": "vmaf"
+    },
+    "368991eb316c90f9cb448115a98ced39fc9a8342d678a0e6e0a92489acd5bab6": {
+      "signature": {
+        "size": 22488410,
+        "mtime_ns": 1781970572956270400
+      },
+      "l0_vmaf": 99.26164,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-touring-a-lake-in-the-middle-of-a-large-pine-41377": {
+      "signature": {
+        "size": 31666922,
+        "mtime_ns": 1781971763841692600
+      },
+      "l0_vmaf": 97.561495,
+      "l0_metric": "vmaf"
+    },
+    "-h5KF2SffqI-Scene-012": {
+      "signature": {
+        "size": 549495,
+        "mtime_ns": 1781969326281874900
+      },
+      "l0_vmaf": 96.469235,
+      "l0_metric": "vmaf"
+    },
+    "26b5227f6fee7d10d400f52fed18642e68b1ab9fdb551344755fcfc8bfc087e6": {
+      "signature": {
+        "size": 43940598,
+        "mtime_ns": 1781970463116877600
+      },
+      "l0_vmaf": 94.130687,
+      "l0_metric": "vmaf"
+    },
+    "35134b0cf37d9489713dd7c60155c9db73438cab0dac0d5b9a9f54dc1a40dbd9": {
+      "signature": {
+        "size": 7676438,
+        "mtime_ns": 1781970492605240800
+      },
+      "l0_vmaf": 97.155352,
+      "l0_metric": "vmaf"
+    },
+    "2d8964fc4d685ae1df767c2ef35f7e242a22e78248b757e6258aef36ea8313d7": {
+      "signature": {
+        "size": 8748228,
+        "mtime_ns": 1781970462370257800
+      },
+      "l0_vmaf": 97.265902,
+      "l0_metric": "vmaf"
+    },
+    "d0122b83bebf461724db5983eba694f209f702c82f038eade45bbac17bd6aaa6": {
+      "signature": {
+        "size": 21628838,
+        "mtime_ns": 1781971222605023700
+      },
+      "l0_vmaf": 89.272543,
+      "l0_metric": "vmaf"
+    },
+    "30448d4dd6c7d6146f69a63ee1ef2744c0f5d83972d0531b4b9c2a22562ea0e7": {
+      "signature": {
+        "size": 14154173,
+        "mtime_ns": 1781970484722546200
+      },
+      "l0_vmaf": 94.890708,
+      "l0_metric": "vmaf"
+    },
+    "1c663b98-e28a-4036-b66e-17d942902d32": {
+      "signature": {
+        "size": 52410282,
+        "mtime_ns": 1781970344701508300
+      },
+      "l0_vmaf": 97.807174,
+      "l0_metric": "vmaf"
+    },
+    "BFUst2Yf4xw": {
+      "signature": {
+        "size": 14477974,
+        "mtime_ns": 1781970915368014900
+      },
+      "l0_vmaf": 97.474611,
+      "l0_metric": "vmaf"
+    },
+    "f7f51219e0a5df46f72eec9e60696909f2e0d60052f4887618ce65673bc9a4fc": {
+      "signature": {
+        "size": 8950542,
+        "mtime_ns": 1781971267465303500
+      },
+      "l0_vmaf": 97.057078,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-forest-covered-by-mist-at-sunrise-from-the-heights-28339": {
+      "signature": {
+        "size": 11214214,
+        "mtime_ns": 1781971514265813300
+      },
+      "l0_vmaf": 96.25713,
+      "l0_metric": "vmaf"
+    },
+    "054992d4-aa9a-4904-8699-3ecf422e0312": {
+      "signature": {
+        "size": 51413563,
+        "mtime_ns": 1781969578419454900
+      },
+      "l0_vmaf": 98.912703,
+      "l0_metric": "vmaf"
+    },
+    "QNLbiNBxo6g": {
+      "signature": {
+        "size": 14407051,
+        "mtime_ns": 1781971011895962000
+      },
+      "l0_vmaf": 96.405703,
+      "l0_metric": "vmaf"
+    },
+    "02b87db147d09c45595ed75d90304e7ef3074d32904c6e716ca486777bc53f06": {
+      "signature": {
+        "size": 14321660,
+        "mtime_ns": 1781969425917401900
+      },
+      "l0_vmaf": 93.04721,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-aerial-shot-of-calm-blue-sea-1080": {
+      "signature": {
+        "size": 69178104,
+        "mtime_ns": 1781971504032726200
+      },
+      "l0_vmaf": 98.98216,
+      "l0_metric": "vmaf"
+    },
+    "YnL5ZmkrTwU": {
+      "signature": {
+        "size": 7472830,
+        "mtime_ns": 1781971074829136300
+      },
+      "l0_vmaf": 96.963206,
+      "l0_metric": "vmaf"
+    },
+    "1b5a84e57ca5f5f95a042de5cdc572aabf1b02002bcc32d0a579cfcefa50d563": {
+      "signature": {
+        "size": 44064326,
+        "mtime_ns": 1781970231497798100
+      },
+      "l0_vmaf": 97.631845,
+      "l0_metric": "vmaf"
+    },
+    "080657b3-7f23-4285-96ec-39136e58cdf1": {
+      "signature": {
+        "size": 43171429,
+        "mtime_ns": 1781969743744761000
+      },
+      "l0_vmaf": 97.448932,
+      "l0_metric": "vmaf"
+    },
+    "-h5KF2SffqI-Scene-003": {
+      "signature": {
+        "size": 802731,
+        "mtime_ns": 1781969325125733000
+      },
+      "l0_vmaf": 97.27774,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-tourists-at-a-paradise-pier-2887": {
+      "signature": {
+        "size": 48895475,
+        "mtime_ns": 1781971800845304300
+      },
+      "l0_vmaf": 97.76333,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-arid-mountain-during-the-morning-43134": {
+      "signature": {
+        "size": 14535578,
+        "mtime_ns": 1781971452178624900
+      },
+      "l0_vmaf": 94.414213,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-woman-sitting-at-lifeguard-station-2056": {
+      "signature": {
+        "size": 34115072,
+        "mtime_ns": 1781971885591799300
+      },
+      "l0_vmaf": 94.980902,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-sea-water-texture-waving-44372": {
+      "signature": {
+        "size": 43917666,
+        "mtime_ns": 1781971724966311000
+      },
+      "l0_vmaf": 95.308434,
+      "l0_metric": "vmaf"
+    },
+    "Sunfeast_v_uOk4EFDsDP4": {
+      "signature": {
+        "size": 2721762,
+        "mtime_ns": 1781971028265958800
+      },
+      "l0_vmaf": 99.124181,
+      "l0_metric": "vmaf"
+    },
+    "1f6afaa3-cc2b-44a9-b0e1-84a115af7ce2": {
+      "signature": {
+        "size": 141823413,
+        "mtime_ns": 1781970433429384300
+      },
+      "l0_vmaf": 99.059084,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-sunny-and-paradisiacal-gulf-in-panoramic-view-50149": {
+      "signature": {
+        "size": 65524478,
+        "mtime_ns": 1781971878996708600
+      },
+      "l0_vmaf": 97.87813,
+      "l0_metric": "vmaf"
+    },
+    "uGcCmiNKRTs": {
+      "signature": {
+        "size": 706570,
+        "mtime_ns": 1781971911326725400
+      },
+      "l0_vmaf": 95.937154,
+      "l0_metric": "vmaf"
+    },
+    "WQ7YcPfpxnY": {
+      "signature": {
+        "size": 2152681,
+        "mtime_ns": 1781971060693803100
+      },
+      "l0_vmaf": 96.622614,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-small-waves-caressing-the-sand-of-a-sunny-beach-50274": {
+      "signature": {
+        "size": 16153753,
+        "mtime_ns": 1781971704348643900
+      },
+      "l0_vmaf": 94.803042,
+      "l0_metric": "vmaf"
+    },
+    "c66e77dc337b8c6ffb69d6d0c42f5564bf0cb39d5b6853fa74d21a4fc792cd03": {
+      "signature": {
+        "size": 34161327,
+        "mtime_ns": 1781971170061075200
+      },
+      "l0_vmaf": 83.268884,
+      "l0_metric": "vmaf"
+    },
+    "g9dSVkqzs7k": {
+      "signature": {
+        "size": 12029189,
+        "mtime_ns": 1781971291284688500
+      },
+      "l0_vmaf": 96.799531,
+      "l0_metric": "vmaf"
+    },
+    "ob6OyC_G308": {
+      "signature": {
+        "size": 7324209,
+        "mtime_ns": 1781971909635979700
+      },
+      "l0_vmaf": 97.624423,
+      "l0_metric": "vmaf"
+    },
+    "6ca5f8c17dfa9d59a36d473880c4e14ffdc24a8f5f794c150605106f7287b668": {
+      "signature": {
+        "size": 37838366,
+        "mtime_ns": 1781970793822662400
+      },
+      "l0_vmaf": 66.123236,
+      "l0_metric": "vmaf"
+    },
+    "414c66b7ec44c7cf58b97c3932bb59c552065da82197f675a09f2d501fbd9b88": {
+      "signature": {
+        "size": 22006372,
+        "mtime_ns": 1781970610807144500
+      },
+      "l0_vmaf": 96.639372,
+      "l0_metric": "vmaf"
+    },
+    "EtkmVXeEX8E": {
+      "signature": {
+        "size": 10552355,
+        "mtime_ns": 1781970960664901900
+      },
+      "l0_vmaf": 97.574373,
+      "l0_metric": "vmaf"
+    },
+    "393c39d61f1ae6a2bea927dbcf0d651a5acac737d99fe4f5772cd2e2fe84c2e3": {
+      "signature": {
+        "size": 12665742,
+        "mtime_ns": 1781970581249348800
+      },
+      "l0_vmaf": 96.696419,
+      "l0_metric": "vmaf"
+    },
+    "_3gbo_NinT0": {
+      "signature": {
+        "size": 3533068,
+        "mtime_ns": 1781971078034026300
+      },
+      "l0_vmaf": 96.390011,
+      "l0_metric": "vmaf"
+    },
+    "1164c169-a2a9-4e67-bc23-c6104a4e8474": {
+      "signature": {
+        "size": 159432637,
+        "mtime_ns": 1781969961141349000
+      },
+      "l0_vmaf": 98.905956,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-sunset-behind-mountain-silhouette-2126": {
+      "signature": {
+        "size": 2271332,
+        "mtime_ns": 1781971738889022300
+      },
+      "l0_vmaf": 95.285834,
+      "l0_metric": "vmaf"
+    },
+    "0257417f342a89f2db9e8dd2f10cca1acc1d8d30684666a39e3c24c034fb255d": {
+      "signature": {
+        "size": 21015860,
+        "mtime_ns": 1781969397568635700
+      },
+      "l0_vmaf": 98.808866,
+      "l0_metric": "vmaf"
+    },
+    "4wjwyHk4crY": {
+      "signature": {
+        "size": 49751083,
+        "mtime_ns": 1781970755744569500
+      },
+      "l0_vmaf": 99.120459,
+      "l0_metric": "vmaf"
+    },
+    "9c3ed5364b73f7eb85e2aa423e18d80a753f0d68604ab536a9c76d2f3930cff3": {
+      "signature": {
+        "size": 27382258,
+        "mtime_ns": 1781970820304129100
+      },
+      "l0_vmaf": 73.002908,
+      "l0_metric": "vmaf"
+    },
+    "b327f7868e1dbe39c2e05f305948fa728a88946f080f842dd8d9b0ccefb3741c": {
+      "signature": {
+        "size": 3570600,
+        "mtime_ns": 1781971096775014100
+      },
+      "l0_vmaf": 98.112662,
+      "l0_metric": "vmaf"
+    },
+    "cd84e6f5b3d92e9a3eeb8eea43f31998e65e437bac7ffc90040147770c457d4f": {
+      "signature": {
+        "size": 40376023,
+        "mtime_ns": 1781971225325386300
+      },
+      "l0_vmaf": 87.886951,
+      "l0_metric": "vmaf"
+    },
+    "iUfCeJn1x0U": {
+      "signature": {
+        "size": 31026166,
+        "mtime_ns": 1781971301166259200
+      },
+      "l0_vmaf": 95.60286,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-edge-of-a-coast-from-an-overhead-aerial-view-50255": {
+      "signature": {
+        "size": 34083109,
+        "mtime_ns": 1781971479569903300
+      },
+      "l0_vmaf": 98.594074,
+      "l0_metric": "vmaf"
+    },
+    "49cd25b687ced54d806d676beb05a698bb646e9bee9f8bf490a0b14a499eb2e3": {
+      "signature": {
+        "size": 40603442,
+        "mtime_ns": 1781970684175824000
+      },
+      "l0_vmaf": 88.038024,
+      "l0_metric": "vmaf"
+    },
+    "c574e3db4ef74af127c3897792a3e4d477f36f0f02fc97ff99519aa96cdbf58f": {
+      "signature": {
+        "size": 46087600,
+        "mtime_ns": 1781971138935014000
+      },
+      "l0_vmaf": 93.251232,
+      "l0_metric": "vmaf"
+    },
+    "14bdaca10e7fca445af1770c8b2704ae05fabe869806a0f96152cc531611ea0d": {
+      "signature": {
+        "size": 12418467,
+        "mtime_ns": 1781970032165770700
+      },
+      "l0_vmaf": 92.080408,
+      "l0_metric": "vmaf"
+    },
+    "0423b4460685c13f45da0075dcf0ecb3fb7a6898b0e38f09d9a7b89090d863f3": {
+      "signature": {
+        "size": 27833699,
+        "mtime_ns": 1781969589709089800
+      },
+      "l0_vmaf": 69.630001,
+      "l0_metric": "vmaf"
+    },
+    "9df7415306a9efea1a5c04a551ccbf2447660d6578bbdc6587698dbeef23767f": {
+      "signature": {
+        "size": 73931836,
+        "mtime_ns": 1781970922594065100
+      },
+      "l0_vmaf": 79.99407,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-aerial-tour-of-a-large-meadow-covered-with-vegetation-41550": {
+      "signature": {
+        "size": 15105654,
+        "mtime_ns": 1781971418042953200
+      },
+      "l0_vmaf": 97.201758,
+      "l0_metric": "vmaf"
+    },
+    "mailman": {
+      "signature": {
+        "size": 3130435,
+        "mtime_ns": 1781971318244184800
+      },
+      "l0_vmaf": 99.598572,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-forest-in-a-shot-from-high-in-the-air-44626": {
+      "signature": {
+        "size": 80746495,
+        "mtime_ns": 1781971614521768800
+      },
+      "l0_vmaf": 99.839311,
+      "l0_metric": "vmaf"
+    },
+    "120fb2f2-56f1-42a2-813c-cc1442ae7a9a": {
+      "signature": {
+        "size": 134403141,
+        "mtime_ns": 1781970032933076600
+      },
+      "l0_vmaf": 91.950455,
+      "l0_metric": "vmaf"
+    },
+    "098a85d7-fcf6-42f2-9699-df3236f5bc2f": {
+      "signature": {
+        "size": 76689221,
+        "mtime_ns": 1781969835029133900
+      },
+      "l0_vmaf": 95.652025,
+      "l0_metric": "vmaf"
+    },
+    "9eaebab94fd8d10d8d27502a97be0386855ff04af72bba16efd7d15184060440": {
+      "signature": {
+        "size": 11009663,
+        "mtime_ns": 1781970888882951300
+      },
+      "l0_vmaf": 97.312892,
+      "l0_metric": "vmaf"
+    },
+    "wK95JRF4fgk": {
+      "signature": {
+        "size": 16450299,
+        "mtime_ns": 1781971928364330800
+      },
+      "l0_vmaf": 96.267702,
+      "l0_metric": "vmaf"
+    },
+    "snYvdJ3uzII": {
+      "signature": {
+        "size": 9339335,
+        "mtime_ns": 1781971898540981300
+      },
+      "l0_vmaf": 94.537532,
+      "l0_metric": "vmaf"
+    },
+    "ySOrM4-zDzQ": {
+      "signature": {
+        "size": 9076302,
+        "mtime_ns": 1781971962492794300
+      },
+      "l0_vmaf": 96.302576,
+      "l0_metric": "vmaf"
+    },
+    "cdbd462151a8cc05f4956ee06c243bd4dbed22457c10dd92c55650bd83a81db7": {
+      "signature": {
+        "size": 14596396,
+        "mtime_ns": 1781971161065126700
+      },
+      "l0_vmaf": 99.320906,
+      "l0_metric": "vmaf"
+    },
+    "4601e548414dc33a3bc30f0e4e265e137c95423599f89eb539595c95ce213ed2": {
+      "signature": {
+        "size": 19828973,
+        "mtime_ns": 1781970633193766800
+      },
+      "l0_vmaf": 89.34979,
+      "l0_metric": "vmaf"
+    },
+    "1bec800a-c3cf-431f-bf0a-7632ad53bcb7": {
+      "signature": {
+        "size": 55048463,
+        "mtime_ns": 1781970366091197800
+      },
+      "l0_vmaf": 99.593384,
+      "l0_metric": "vmaf"
+    },
+    "SFUOcl6JpVk": {
+      "signature": {
+        "size": 8918309,
+        "mtime_ns": 1781971022671696300
+      },
+      "l0_vmaf": 95.46122,
+      "l0_metric": "vmaf"
+    },
+    "3c40aa08662f795bdbf31034b0e1d9f253debdddaf522dc412cdd7c36e852202": {
+      "signature": {
+        "size": 4923216,
+        "mtime_ns": 1781970590784086900
+      },
+      "l0_vmaf": 96.765959,
+      "l0_metric": "vmaf"
+    },
+    "8W5Y5hnzXnY": {
+      "signature": {
+        "size": 7331194,
+        "mtime_ns": 1781970776433877100
+      },
+      "l0_vmaf": 97.53709,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-sunset-from-an-agave-field-44276": {
+      "signature": {
+        "size": 22496060,
+        "mtime_ns": 1781971743648187700
+      },
+      "l0_vmaf": 96.927924,
+      "l0_metric": "vmaf"
+    },
+    "lxG0Njfu0Lk": {
+      "signature": {
+        "size": 11690363,
+        "mtime_ns": 1781971317475403900
+      },
+      "l0_vmaf": 93.628348,
+      "l0_metric": "vmaf"
+    },
+    "36bcee5b417d6eb79c89a7ad3471fbb7b3dfc33cb2384d795d4127ffe7fe9d23": {
+      "signature": {
+        "size": 40138482,
+        "mtime_ns": 1781970559331499000
+      },
+      "l0_vmaf": 72.3725,
+      "l0_metric": "vmaf"
+    },
+    "0d271871-c8ba-4249-9434-d39ce0060e58": {
+      "signature": {
+        "size": 34109371,
+        "mtime_ns": 1781969798161108900
+      },
+      "l0_vmaf": 98.486716,
+      "l0_metric": "vmaf"
+    },
+    "1de259f4-6130-4c10-a83c-e2a6b78c9d34": {
+      "signature": {
+        "size": 58603881,
+        "mtime_ns": 1781970357982101900
+      },
+      "l0_vmaf": 99.168979,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-natural-landscape-with-a-road-at-sunset-50267": {
+      "signature": {
+        "size": 8840505,
+        "mtime_ns": 1781971608654712400
+      },
+      "l0_vmaf": 96.131225,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-bushy-forest-in-an-aerial-shot-44635": {
+      "signature": {
+        "size": 56485704,
+        "mtime_ns": 1781971552968701000
+      },
+      "l0_vmaf": 99.667603,
+      "l0_metric": "vmaf"
+    },
+    "c9apUmVALRk": {
+      "signature": {
+        "size": 15923457,
+        "mtime_ns": 1781971145443052900
+      },
+      "l0_vmaf": 97.631266,
+      "l0_metric": "vmaf"
+    },
+    "69DwHUg2f7s": {
+      "signature": {
+        "size": 5146231,
+        "mtime_ns": 1781970738143700300
+      },
+      "l0_vmaf": 96.180132,
+      "l0_metric": "vmaf"
+    },
+    "1f7f513e-5b60-4adc-b0f2-d0cf384570b0": {
+      "signature": {
+        "size": 72254631,
+        "mtime_ns": 1781970455359101100
+      },
+      "l0_vmaf": 98.798451,
+      "l0_metric": "vmaf"
+    },
+    "3560147f7a0722f5c25ba6b514231c729b7fc24eb6da9505d8d614c7cccdc435": {
+      "signature": {
+        "size": 83167363,
+        "mtime_ns": 1781970573142716500
+      },
+      "l0_vmaf": 77.784747,
+      "l0_metric": "vmaf"
+    },
+    "196e0e8c-f29f-48de-8e1e-ce52c2e76641": {
+      "signature": {
+        "size": 44970489,
+        "mtime_ns": 1781970171003373800
+      },
+      "l0_vmaf": 98.100518,
+      "l0_metric": "vmaf"
+    },
+    "UTzx4tOx8jU": {
+      "signature": {
+        "size": 10622349,
+        "mtime_ns": 1781971054564329400
+      },
+      "l0_vmaf": 96.539283,
+      "l0_metric": "vmaf"
+    },
+    "9c2762bcdd915f6c1f21166d8c57be1056a31349a814b85b85645794eddfb1d0": {
+      "signature": {
+        "size": 46877701,
+        "mtime_ns": 1781970859624452600
+      },
+      "l0_vmaf": 63.919517,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-houses-in-a-forest-during-winter-2598": {
+      "signature": {
+        "size": 22328271,
+        "mtime_ns": 1781971573303653200
+      },
+      "l0_vmaf": 98.169035,
+      "l0_metric": "vmaf"
+    },
+    "2bf3303490d2a7ea8e905cec2489ea38b7a82b8c9b0e8f20798a7e4c916a0336": {
+      "signature": {
+        "size": 74072134,
+        "mtime_ns": 1781970544569147500
+      },
+      "l0_vmaf": 95.253166,
+      "l0_metric": "vmaf"
+    },
+    "llDapKBEoH8": {
+      "signature": {
+        "size": 1836398,
+        "mtime_ns": 1781971313911694500
+      },
+      "l0_vmaf": 97.116312,
+      "l0_metric": "vmaf"
+    },
+    "47c94b48a28168a45006c2cacadb8aceaa9ac7232ac69cec00bda8bbd0545ac7": {
+      "signature": {
+        "size": 143412179,
+        "mtime_ns": 1781970725461328800
+      },
+      "l0_vmaf": 82.480511,
+      "l0_metric": "vmaf"
+    },
+    "66d4ce586f2c4cfb788c386fce5099dee6630bc09b8bc07c6ea032666e123111": {
+      "signature": {
+        "size": 10896883,
+        "mtime_ns": 1781970689425060900
+      },
+      "l0_vmaf": 94.558857,
+      "l0_metric": "vmaf"
+    },
+    "P7uqIikdeVs": {
+      "signature": {
+        "size": 8844613,
+        "mtime_ns": 1781971003075266000
+      },
+      "l0_vmaf": 98.448735,
+      "l0_metric": "vmaf"
+    },
+    "35e7d36484b29d60d27c6b55d9c292abe87fb95f8ef9ab0596f1eb430f3a95ae": {
+      "signature": {
+        "size": 42536338,
+        "mtime_ns": 1781970545527771700
+      },
+      "l0_vmaf": 57.599264,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-snow-covered-ground-a-canadian-forest-3297": {
+      "signature": {
+        "size": 69473085,
+        "mtime_ns": 1781971847616253100
+      },
+      "l0_vmaf": 99.577037,
+      "l0_metric": "vmaf"
+    },
+    "5acfaf7816d53ae1f6a635f96a8ef9900eaa78e4104dd5ead5f7d55a46fd14c4": {
+      "signature": {
+        "size": 24561708,
+        "mtime_ns": 1781970690522922900
+      },
+      "l0_vmaf": 88.713587,
+      "l0_metric": "vmaf"
+    },
+    "xhUO4XcGkAY": {
+      "signature": {
+        "size": 2558487,
+        "mtime_ns": 1781971954206065000
+      },
+      "l0_vmaf": 97.112018,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-fly-over-a-huge-canyon-covered-in-vegetation-41401": {
+      "signature": {
+        "size": 77874792,
+        "mtime_ns": 1781971614039860300
+      },
+      "l0_vmaf": 95.911741,
+      "l0_metric": "vmaf"
+    },
+    "airplane_landing": {
+      "signature": {
+        "size": 4788312,
+        "mtime_ns": 1781971089413768900
+      },
+      "l0_vmaf": 96.963454,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-flying-over-a-lake-on-a-plain-in-nature-26074": {
+      "signature": {
+        "size": 9389248,
+        "mtime_ns": 1781971487529781500
+      },
+      "l0_vmaf": 95.542075,
+      "l0_metric": "vmaf"
+    },
+    "1a1cecb8-2476-4966-9786-3fe0dce1ec0f": {
+      "signature": {
+        "size": 169443547,
+        "mtime_ns": 1781970310699131500
+      },
+      "l0_vmaf": 99.719473,
+      "l0_metric": "vmaf"
+    },
+    "119e8da68d67c1dd05ba924b46f0a04bc217c8e67cba3d6eabba21556669ca6b": {
+      "signature": {
+        "size": 6125803,
+        "mtime_ns": 1781969876569745300
+      },
+      "l0_vmaf": 95.352087,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-pine-forest-covered-with-snow-on-a-hill-in-canada-3331": {
+      "signature": {
+        "size": 22493548,
+        "mtime_ns": 1781971640810512700
+      },
+      "l0_vmaf": 96.942403,
+      "l0_metric": "vmaf"
+    },
+    "mdsLfasMJUk": {
+      "signature": {
+        "size": 7100723,
+        "mtime_ns": 1781971332499638500
+      },
+      "l0_vmaf": 98.044541,
+      "l0_metric": "vmaf"
+    },
+    "VBTWJ3s1aO8": {
+      "signature": {
+        "size": 2798480,
+        "mtime_ns": 1781971060518719500
+      },
+      "l0_vmaf": 96.92228,
+      "l0_metric": "vmaf"
+    },
+    "3b4e84e77bb956c1c223eb29c2092f481dadc1c68a49cb17c6e36bb1b443a454": {
+      "signature": {
+        "size": 19180306,
+        "mtime_ns": 1781970589459580800
+      },
+      "l0_vmaf": 93.556032,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-clouds-and-blue-sky-background-2408": {
+      "signature": {
+        "size": 8770960,
+        "mtime_ns": 1781971448970397700
+      },
+      "l0_vmaf": 94.977847,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-flying-over-a-large-plain-with-a-town-plots-and-26077": {
+      "signature": {
+        "size": 10935318,
+        "mtime_ns": 1781971493111155900
+      },
+      "l0_vmaf": 94.864159,
+      "l0_metric": "vmaf"
+    },
+    "Ayfw67yu6us": {
+      "signature": {
+        "size": 7473467,
+        "mtime_ns": 1781970909364351300
+      },
+      "l0_vmaf": 97.478407,
+      "l0_metric": "vmaf"
+    },
+    "vu4JHonoMlE": {
+      "signature": {
+        "size": 10883574,
+        "mtime_ns": 1781971943214358200
+      },
+      "l0_vmaf": 96.233229,
+      "l0_metric": "vmaf"
+    },
+    "053ca9bc-4822-4573-b04e-aea0c1ae97df": {
+      "signature": {
+        "size": 166626975,
+        "mtime_ns": 1781969699045791000
+      },
+      "l0_vmaf": 95.575774,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-aerial-landscape-around-an-arid-and-rocky-mountain-range-41364": {
+      "signature": {
+        "size": 133104340,
+        "mtime_ns": 1781971447659868500
+      },
+      "l0_vmaf": 97.788013,
+      "l0_metric": "vmaf"
+    },
+    "cfbf4fc6223e8c26ff7a217ecea4120245833207eb0750cd429f646ce60e6c21": {
+      "signature": {
+        "size": 78778168,
+        "mtime_ns": 1781971315774001500
+      },
+      "l0_vmaf": 93.004255,
+      "l0_metric": "vmaf"
+    },
+    "cfecd00cf7dc5f626247763f880cbeae40449b667ce2affdc23c8dececdd88b1": {
+      "signature": {
+        "size": 45604219,
+        "mtime_ns": 1781971205333923300
+      },
+      "l0_vmaf": 83.959014,
+      "l0_metric": "vmaf"
+    },
+    "07a2ef8c-e9dd-4b53-a754-5dad076407aa": {
+      "signature": {
+        "size": 166821828,
+        "mtime_ns": 1781969807660352300
+      },
+      "l0_vmaf": 98.26935,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-rocky-surface-of-a-mountain-in-an-arid-climate-49789": {
+      "signature": {
+        "size": 21655798,
+        "mtime_ns": 1781971676338027000
+      },
+      "l0_vmaf": 99.763642,
+      "l0_metric": "vmaf"
+    },
+    "15db3714-87b2-407a-a0b7-574a89aac6a6": {
+      "signature": {
+        "size": 37197386,
+        "mtime_ns": 1781970089130236200
+      },
+      "l0_vmaf": 97.466157,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-flying-over-a-plain-with-crop-fields-44277": {
+      "signature": {
+        "size": 14180857,
+        "mtime_ns": 1781971499038637100
+      },
+      "l0_vmaf": 95.51925,
+      "l0_metric": "vmaf"
+    },
+    "DD9XArqVEAE": {
+      "signature": {
+        "size": 5243658,
+        "mtime_ns": 1781970949056370200
+      },
+      "l0_vmaf": 96.297034,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-the-meadow-in-a-pine-forest-4485": {
+      "signature": {
+        "size": 14104084,
+        "mtime_ns": 1781971752288519900
+      },
+      "l0_vmaf": 96.062162,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-aerial-panorama-of-a-coast-and-its-reliefs-36615": {
+      "signature": {
+        "size": 10161885,
+        "mtime_ns": 1781971352577953800
+      },
+      "l0_vmaf": 95.679615,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-cloud-filled-sky-above-a-hill-41553": {
+      "signature": {
+        "size": 4799831,
+        "mtime_ns": 1781971444859386400
+      },
+      "l0_vmaf": 93.910861,
+      "l0_metric": "vmaf"
+    },
+    "9afebaded9a550147a0e119eccd25e02be7512402edea96f47a1d6832e418000": {
+      "signature": {
+        "size": 41927076,
+        "mtime_ns": 1781970804827728800
+      },
+      "l0_vmaf": 93.62294,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-a-hill-by-the-sea-4393": {
+      "signature": {
+        "size": 57551829,
+        "mtime_ns": 1781971429790283800
+      },
+      "l0_vmaf": 99.907363,
+      "l0_metric": "vmaf"
+    },
+    "38dfcc315e3c9b79d8f829455342390fce4fd00e8e5c9eb732f7fef6b9ed3ab0": {
+      "signature": {
+        "size": 40080434,
+        "mtime_ns": 1781970631101664500
+      },
+      "l0_vmaf": 99.749602,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-set-of-plateaus-seen-from-the-heights-in-a-sunset-26070": {
+      "signature": {
+        "size": 10329062,
+        "mtime_ns": 1781971682534635100
+      },
+      "l0_vmaf": 96.182282,
+      "l0_metric": "vmaf"
+    },
+    "jPP3fyyDIJg": {
+      "signature": {
+        "size": 5397648,
+        "mtime_ns": 1781971304888057100
+      },
+      "l0_vmaf": 95.79894,
+      "l0_metric": "vmaf"
+    },
+    "-UsrYdMIikY": {
+      "signature": {
+        "size": 4510187,
+        "mtime_ns": 1781969329670404900
+      },
+      "l0_vmaf": 96.553184,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-a-luxury-tourist-island-with-a-pier-and-bungalows-2901": {
+      "signature": {
+        "size": 22142053,
+        "mtime_ns": 1781971333532322300
+      },
+      "l0_vmaf": 95.197282,
+      "l0_metric": "vmaf"
+    },
+    "TfhF8euiLuc": {
+      "signature": {
+        "size": 13449172,
+        "mtime_ns": 1781971073759028300
+      },
+      "l0_vmaf": 96.925305,
+      "l0_metric": "vmaf"
+    },
+    "011346a8f5e5699a220f47d03679aa68bcae53e03364925976912cbdaf7c8d6c": {
+      "signature": {
+        "size": 6875249,
+        "mtime_ns": 1781969333542459100
+      },
+      "l0_vmaf": 95.695949,
+      "l0_metric": "vmaf"
+    },
+    "9a6a26bf3f8a3f3df59e87d61a8cbced4782c2360f6b71b00001ef378d515d8c": {
+      "signature": {
+        "size": 82534621,
+        "mtime_ns": 1781970883411497100
+      },
+      "l0_vmaf": 58.933424,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-tourist-coastal-city-2621": {
+      "signature": {
+        "size": 35558779,
+        "mtime_ns": 1781971774951306900
+      },
+      "l0_vmaf": 99.668285,
+      "l0_metric": "vmaf"
+    },
+    "34f5d7d1f2595ccbba3a2ca35d08568bd765d6cd56dee758831b01311b7de2a8": {
+      "signature": {
+        "size": 12812118,
+        "mtime_ns": 1781970507910002100
+      },
+      "l0_vmaf": 96.204023,
+      "l0_metric": "vmaf"
+    },
+    "1dd24d94-8770-4f2c-b1ee-008ddc561ba9": {
+      "signature": {
+        "size": 61667338,
+        "mtime_ns": 1781970348854982100
+      },
+      "l0_vmaf": 97.383183,
+      "l0_metric": "vmaf"
+    },
+    "-Y8QAGKYl18": {
+      "signature": {
+        "size": 21083813,
+        "mtime_ns": 1781969381527442200
+      },
+      "l0_vmaf": 98.643395,
+      "l0_metric": "vmaf"
+    },
+    "269dc598f8937f0eb0a0199514f77c04e4388bb6b16f430efd3713283d939171": {
+      "signature": {
+        "size": 84296684,
+        "mtime_ns": 1781970471318884600
+      },
+      "l0_vmaf": 85.248099,
+      "l0_metric": "vmaf"
+    },
+    "PXCbERlzijw": {
+      "signature": {
+        "size": 16979433,
+        "mtime_ns": 1781971014750003700
+      },
+      "l0_vmaf": 99.654968,
+      "l0_metric": "vmaf"
+    },
+    "0f95980c322dd11e07d167db4af700f18046785e2e4f51e16aebbc1143055f76": {
+      "signature": {
+        "size": 70022764,
+        "mtime_ns": 1781969963509280000
+      },
+      "l0_vmaf": 97.246199,
+      "l0_metric": "vmaf"
+    },
+    "0adef096fae363404f8513a508c996eca0f255b9f76c9d7b82d67b02de518e1b": {
+      "signature": {
+        "size": 9835696,
+        "mtime_ns": 1781969765464454500
+      },
+      "l0_vmaf": 95.419762,
+      "l0_metric": "vmaf"
+    },
+    "1b9ed208-7309-4ef5-8dec-3c9b0f482a14": {
+      "signature": {
+        "size": 21490295,
+        "mtime_ns": 1781970237441897700
+      },
+      "l0_vmaf": 99.719712,
+      "l0_metric": "vmaf"
+    },
+    "3d2275f7e73020d419bd03a84166f1dd7f4c045d4bd13c4a0d439bf3919a988e": {
+      "signature": {
+        "size": 5400091,
+        "mtime_ns": 1781970604281789500
+      },
+      "l0_vmaf": 97.317924,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-hot-beach-in-a-timelapse-44486": {
+      "signature": {
+        "size": 23326178,
+        "mtime_ns": 1781971562901811700
+      },
+      "l0_vmaf": 97.186169,
+      "l0_metric": "vmaf"
+    },
+    "2d5487dc9dcb4965a4371579f66204f3f808bc50f92cbc47a0db4105dfa647f5": {
+      "signature": {
+        "size": 5388933,
+        "mtime_ns": 1781970439637700500
+      },
+      "l0_vmaf": 95.163751,
+      "l0_metric": "vmaf"
+    },
+    "EF5Z2JbWEp8": {
+      "signature": {
+        "size": 3775542,
+        "mtime_ns": 1781970948633602100
+      },
+      "l0_vmaf": 97.682992,
+      "l0_metric": "vmaf"
+    },
+    "-FuAouPJlJM": {
+      "signature": {
+        "size": 16216445,
+        "mtime_ns": 1781969382774186100
+      },
+      "l0_vmaf": 97.876366,
+      "l0_metric": "vmaf"
+    },
+    "2afa326573692a9a374d50ce2df9d5730e78c29c61c85878ff82a2ff73b8e928": {
+      "signature": {
+        "size": 68299642,
+        "mtime_ns": 1781970436633693600
+      },
+      "l0_vmaf": 84.121654,
+      "l0_metric": "vmaf"
+    },
+    "347209e55e640cf66d3fc6e91cb12db4bed218ed163a69918c3f860300308fc6": {
+      "signature": {
+        "size": 47183746,
+        "mtime_ns": 1781970483030682900
+      },
+      "l0_vmaf": 69.3711,
+      "l0_metric": "vmaf"
+    },
+    "0ee1471a-eaf5-44aa-8b60-78b49d4dcb0e": {
+      "signature": {
+        "size": 13407300,
+        "mtime_ns": 1781969819868398000
+      },
+      "l0_vmaf": 96.559424,
+      "l0_metric": "vmaf"
+    },
+    "K4GqeIOr0lI": {
+      "signature": {
+        "size": 23739218,
+        "mtime_ns": 1781970990586156100
+      },
+      "l0_vmaf": 99.890629,
+      "l0_metric": "vmaf"
+    },
+    "1be0198d-6877-4160-a2cd-ff5220267eeb": {
+      "signature": {
+        "size": 38741424,
+        "mtime_ns": 1781970249508271300
+      },
+      "l0_vmaf": 97.370065,
+      "l0_metric": "vmaf"
+    },
+    "09d1dc5f-ae4b-4c88-bd71-d4e44abeb65b": {
+      "signature": {
+        "size": 145656711,
+        "mtime_ns": 1781969873746666700
+      },
+      "l0_vmaf": 99.078478,
+      "l0_metric": "vmaf"
+    },
+    "b29e4f783a9d3f589a2320eacfd39de4a6dc52f08d60d3e5e9634858fa0ea355": {
+      "signature": {
+        "size": 51224944,
+        "mtime_ns": 1781971190881702100
+      },
+      "l0_vmaf": 89.855179,
+      "l0_metric": "vmaf"
+    },
+    "03338f6eaf880d9be788f3acee831c161acbaea45ec7b40e49a2240b28ca04fa": {
+      "signature": {
+        "size": 20113895,
+        "mtime_ns": 1781969474233386000
+      },
+      "l0_vmaf": 98.76151,
+      "l0_metric": "vmaf"
+    },
+    "s9vhz6F5QWM": {
+      "signature": {
+        "size": 3345342,
+        "mtime_ns": 1781971893035363200
+      },
+      "l0_vmaf": 96.812862,
+      "l0_metric": "vmaf"
+    },
+    "S893jAVHP3Y": {
+      "signature": {
+        "size": 20958290,
+        "mtime_ns": 1781971019097854400
+      },
+      "l0_vmaf": 96.4079,
+      "l0_metric": "vmaf"
+    },
+    "b98157a6886a52921c3576f2b3fa8feae244b6e5a844a567e39dcbd999d14b63": {
+      "signature": {
+        "size": 73838405,
+        "mtime_ns": 1781971211993663000
+      },
+      "l0_vmaf": 88.308874,
+      "l0_metric": "vmaf"
+    },
+    "ZW-fNSbXZ0c": {
+      "signature": {
+        "size": 8772960,
+        "mtime_ns": 1781971096336083100
+      },
+      "l0_vmaf": 96.654492,
+      "l0_metric": "vmaf"
+    },
+    "Ub6mxNqL1S4": {
+      "signature": {
+        "size": 3991000,
+        "mtime_ns": 1781971052307108300
+      },
+      "l0_vmaf": 95.606743,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-flight-over-a-natural-relief-with-a-road-at-sunset-50263": {
+      "signature": {
+        "size": 8919197,
+        "mtime_ns": 1781971477087762700
+      },
+      "l0_vmaf": 95.173018,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-waterfall-between-red-rocks-and-trees-528": {
+      "signature": {
+        "size": 138058161,
+        "mtime_ns": 1781971966005135900
+      },
+      "l0_vmaf": 96.4193,
+      "l0_metric": "vmaf"
+    },
+    "06df3251-8d22-4ea0-8d0a-0ae4760d771f": {
+      "signature": {
+        "size": 68111285,
+        "mtime_ns": 1781969825344467000
+      },
+      "l0_vmaf": 99.149231,
+      "l0_metric": "vmaf"
+    },
+    "113f475e873d7a1f56562518262d8eb9c0e1d81a1cf5f7d7700bf5c69dc610d8": {
+      "signature": {
+        "size": 39638938,
+        "mtime_ns": 1781969896467583300
+      },
+      "l0_vmaf": 98.202171,
+      "l0_metric": "vmaf"
+    },
+    "1e175348-39e1-4c14-8d3b-affd189eab21": {
+      "signature": {
+        "size": 25950825,
+        "mtime_ns": 1781970293885487200
+      },
+      "l0_vmaf": 97.721522,
+      "l0_metric": "vmaf"
+    },
+    "cf865ad955098bee4d0d9fc44564862c710a54b51b7be25653f4d4781f9b9c52": {
+      "signature": {
+        "size": 19358067,
+        "mtime_ns": 1781971171075225700
+      },
+      "l0_vmaf": 90.653994,
+      "l0_metric": "vmaf"
+    },
+    "AcC44UAtbKw": {
+      "signature": {
+        "size": 14729605,
+        "mtime_ns": 1781970896227357000
+      },
+      "l0_vmaf": 95.69467,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-natural-landscape-seen-from-an-agave-field-44266": {
+      "signature": {
+        "size": 11881781,
+        "mtime_ns": 1781971604249700600
+      },
+      "l0_vmaf": 95.037636,
+      "l0_metric": "vmaf"
+    },
+    "0afbf08b-09a5-4c15-a85a-5ebf88866443": {
+      "signature": {
+        "size": 46154158,
+        "mtime_ns": 1781969806492442200
+      },
+      "l0_vmaf": 97.932935,
+      "l0_metric": "vmaf"
+    },
+    "1c23283b0303bf3303840126774c2b91206bad4383cc9060610b6185ff39d5bc": {
+      "signature": {
+        "size": 57682721,
+        "mtime_ns": 1781970264155119400
+      },
+      "l0_vmaf": 95.010288,
+      "l0_metric": "vmaf"
+    },
+    "1eee4aaf-a21c-4ae5-82cd-96fdccae6742": {
+      "signature": {
+        "size": 69794123,
+        "mtime_ns": 1781970417148281000
+      },
+      "l0_vmaf": 98.891668,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-sea-and-the-horizon-seen-from-a-rocky-beach-50240": {
+      "signature": {
+        "size": 18672963,
+        "mtime_ns": 1781971682310213500
+      },
+      "l0_vmaf": 97.331014,
+      "l0_metric": "vmaf"
+    },
+    "140ca80c-39c0-4aae-a7f9-285431972107": {
+      "signature": {
+        "size": 26181519,
+        "mtime_ns": 1781970025063804300
+      },
+      "l0_vmaf": 97.337911,
+      "l0_metric": "vmaf"
+    },
+    "d2cc8025d6aefbdec0d076b1ca4762f3e8f1a938de16395ba15edf67f29a3ca4": {
+      "signature": {
+        "size": 12824299,
+        "mtime_ns": 1781971261248828200
+      },
+      "l0_vmaf": 89.229474,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-canadian-forest-during-winter-3407": {
+      "signature": {
+        "size": 61685298,
+        "mtime_ns": 1781971539441322300
+      },
+      "l0_vmaf": 98.19909,
+      "l0_metric": "vmaf"
+    },
+    "01dc966b-851c-49af-b1bb-158c68aac4eb": {
+      "signature": {
+        "size": 145423129,
+        "mtime_ns": 1781969580830132500
+      },
+      "l0_vmaf": 96.085045,
+      "l0_metric": "vmaf"
+    },
+    "06ab6ed4726d5b32417fc9b81ebdd7377f238d2d7eba084bd97409021ead4176": {
+      "signature": {
+        "size": 24353955,
+        "mtime_ns": 1781969641548225700
+      },
+      "l0_vmaf": 96.855154,
+      "l0_metric": "vmaf"
+    },
+    "01f9f9d6-2871-4913-99ea-8ffb7780fc8d": {
+      "signature": {
+        "size": 85213867,
+        "mtime_ns": 1781969555467828700
+      },
+      "l0_vmaf": 99.346111,
+      "l0_metric": "vmaf"
+    },
+    "d3ZtEEBCYmw": {
+      "signature": {
+        "size": 14471280,
+        "mtime_ns": 1781971262057033300
+      },
+      "l0_vmaf": 95.593381,
+      "l0_metric": "vmaf"
+    },
+    "49ppz3mxFe4": {
+      "signature": {
+        "size": 5274279,
+        "mtime_ns": 1781970654768494800
+      },
+      "l0_vmaf": 96.582532,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-formations-of-an-archipelago-with-a-small-beach-36634": {
+      "signature": {
+        "size": 34212798,
+        "mtime_ns": 1781971529039514100
+      },
+      "l0_vmaf": 96.216112,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-aerial-shot-of-a-small-rocky-island-44391": {
+      "signature": {
+        "size": 46635675,
+        "mtime_ns": 1781971411751461600
+      },
+      "l0_vmaf": 96.498556,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-aerial-tour-above-a-cloudy-natural-landscape-39708": {
+      "signature": {
+        "size": 3702608,
+        "mtime_ns": 1781971377475785000
+      },
+      "l0_vmaf": 94.929749,
+      "l0_metric": "vmaf"
+    },
+    "148c82bc-1d2a-453c-93ac-7c32162a694f": {
+      "signature": {
+        "size": 163318247,
+        "mtime_ns": 1781970201884200400
+      },
+      "l0_vmaf": 96.829846,
+      "l0_metric": "vmaf"
+    },
+    "3531e7eb90e1896d2613067ded052cdf130e8745106c3d167c754ccdaf98bc4f": {
+      "signature": {
+        "size": 23902611,
+        "mtime_ns": 1781970499165821300
+      },
+      "l0_vmaf": 90.795616,
+      "l0_metric": "vmaf"
+    },
+    "463a02cec9c79fbe8c94cb7fdc0dd12688ebdc20e0b606de6b6d473d3a5700b9": {
+      "signature": {
+        "size": 13984416,
+        "mtime_ns": 1781970659520972200
+      },
+      "l0_vmaf": 97.027268,
+      "l0_metric": "vmaf"
+    },
+    "floating_cup": {
+      "signature": {
+        "size": 8817769,
+        "mtime_ns": 1781971275632263700
+      },
+      "l0_vmaf": 79.245628,
+      "l0_metric": "vmaf"
+    },
+    "30861e4328715853df100baaf5fd6d76adb97f6025ebf09d2765e6a880d1752c": {
+      "signature": {
+        "size": 66900283,
+        "mtime_ns": 1781970585177240200
+      },
+      "l0_vmaf": 99.92577,
+      "l0_metric": "vmaf"
+    },
+    "1a79947a-72c2-4186-b2b2-463640e00b23": {
+      "signature": {
+        "size": 34905978,
+        "mtime_ns": 1781970238528488300
+      },
+      "l0_vmaf": 96.999724,
+      "l0_metric": "vmaf"
+    },
+    "6a732675b5c0324252530d920d178893b579c48f337f53a69d2d305ed625406f": {
+      "signature": {
+        "size": 17128522,
+        "mtime_ns": 1781970745494608400
+      },
+      "l0_vmaf": 91.738808,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-tree-covered-mountains-1762": {
+      "signature": {
+        "size": 37873714,
+        "mtime_ns": 1781971803761321400
+      },
+      "l0_vmaf": 99.229571,
+      "l0_metric": "vmaf"
+    },
+    "0014ff580afaccc3dd6bf328cb76170089a7838d9d037ad5ed7885e9dd211687": {
+      "signature": {
+        "size": 143718494,
+        "mtime_ns": 1781969537657856100
+      },
+      "l0_vmaf": 81.244254,
+      "l0_metric": "vmaf"
+    },
+    "056ca2389ab78e72845916ddd54baba871f26c009591c3715e1abb9fa59b526f": {
+      "signature": {
+        "size": 7476902,
+        "mtime_ns": 1781969585765386300
+      },
+      "l0_vmaf": 97.551026,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-large-forest-of-abundant-trees-from-above-39716": {
+      "signature": {
+        "size": 16079569,
+        "mtime_ns": 1781971605325235200
+      },
+      "l0_vmaf": 97.391014,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-landscape-from-the-top-of-a-cloudy-mountain-range-39703": {
+      "signature": {
+        "size": 10491293,
+        "mtime_ns": 1781971570159215300
+      },
+      "l0_vmaf": 95.269026,
+      "l0_metric": "vmaf"
+    },
+    "05f672ea-1651-4767-9c8a-0f504805e9c7": {
+      "signature": {
+        "size": 24532814,
+        "mtime_ns": 1781969662764436800
+      },
+      "l0_vmaf": 97.039944,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-a-drone-flies-over-the-colorful-trees-in-the-forest-50577": {
+      "signature": {
+        "size": 37819957,
+        "mtime_ns": 1781971382437060000
+      },
+      "l0_vmaf": 97.51164,
+      "l0_metric": "vmaf"
+    },
+    "1baeab7a85e77009037e93e9b9e675d152de907689a67c573b21367e460d545e": {
+      "signature": {
+        "size": 38031512,
+        "mtime_ns": 1781970329188725000
+      },
+      "l0_vmaf": 94.919397,
+      "l0_metric": "vmaf"
+    },
+    "CVvBvgQELys": {
+      "signature": {
+        "size": 2101972,
+        "mtime_ns": 1781970931733488600
+      },
+      "l0_vmaf": 96.479346,
+      "l0_metric": "vmaf"
+    },
+    "027723498bb1dd668f87eec58d7de33d43a041007d0a632697708c5aca06bf86": {
+      "signature": {
+        "size": 12870622,
+        "mtime_ns": 1781969415234184000
+      },
+      "l0_vmaf": 98.624662,
+      "l0_metric": "vmaf"
+    },
+    "GJ2M77Yz60c-Scene-227": {
+      "signature": {
+        "size": 4431741,
+        "mtime_ns": 1781970959621173000
+      },
+      "l0_vmaf": 98.04961,
+      "l0_metric": "vmaf"
+    },
+    "HW6fwVdMDu8": {
+      "signature": {
+        "size": 5468500,
+        "mtime_ns": 1781970974945452700
+      },
+      "l0_vmaf": 99.041006,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-flying-between-rocky-mountains-with-an-arid-climate-49752": {
+      "signature": {
+        "size": 31029354,
+        "mtime_ns": 1781971510754293500
+      },
+      "l0_vmaf": 99.727364,
+      "l0_metric": "vmaf"
+    },
+    "249b4e9e8610fc18300c43228bc4b1a05faeff508df647e8f2827ecf6512fb05": {
+      "signature": {
+        "size": 25865558,
+        "mtime_ns": 1781970421730897700
+      },
+      "l0_vmaf": 97.745636,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-top-of-a-hill-covered-with-snow-and-pines-3367": {
+      "signature": {
+        "size": 33717838,
+        "mtime_ns": 1781971803999194100
+      },
+      "l0_vmaf": 98.127587,
+      "l0_metric": "vmaf"
+    },
+    "d30aea93558dde44fedf6315799d6927b6cd3b51d41c3e68159f9ae50481bb52": {
+      "signature": {
+        "size": 20934483,
+        "mtime_ns": 1781971255114688700
+      },
+      "l0_vmaf": 98.965289,
+      "l0_metric": "vmaf"
+    },
+    "cdd46e8eeadb607aff85fff9b01cf98de64e53eca16120413e0e511d6de670cf": {
+      "signature": {
+        "size": 9089167,
+        "mtime_ns": 1781971163876762800
+      },
+      "l0_vmaf": 96.516705,
+      "l0_metric": "vmaf"
+    },
+    "4pG1KZS2Y_I": {
+      "signature": {
+        "size": 8388203,
+        "mtime_ns": 1781970672068552000
+      },
+      "l0_vmaf": 96.258349,
+      "l0_metric": "vmaf"
+    },
+    "201576406b87f0088da190374aecb10e4ecd3eb3b724d223e36639fc55815249": {
+      "signature": {
+        "size": 14214947,
+        "mtime_ns": 1781970354914509300
+      },
+      "l0_vmaf": 98.630803,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-valley-time-lapse-4028": {
+      "signature": {
+        "size": 46204781,
+        "mtime_ns": 1781971893263992600
+      },
+      "l0_vmaf": 96.452545,
+      "l0_metric": "vmaf"
+    },
+    "699b3cf7c5b6fc1187aa829ea8e5795b27a06a811fe63d4e9c78e50d87a3c21c": {
+      "signature": {
+        "size": 39357280,
+        "mtime_ns": 1781970735558402400
+      },
+      "l0_vmaf": 70.418834,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-top-of-a-snow-covered-mountain-range-and-pine-forests-3370": {
+      "signature": {
+        "size": 52029495,
+        "mtime_ns": 1781971864426528000
+      },
+      "l0_vmaf": 99.30947,
+      "l0_metric": "vmaf"
+    },
+    "9ea4bf50fce3db4edefc97406e792c88f2501b042427beac21f2b37dbc51eac4": {
+      "signature": {
+        "size": 32215698,
+        "mtime_ns": 1781970935632020200
+      },
+      "l0_vmaf": 98.836315,
+      "l0_metric": "vmaf"
+    },
+    "uI2YtvI15Ow": {
+      "signature": {
+        "size": 11310867,
+        "mtime_ns": 1781971917868304300
+      },
+      "l0_vmaf": 99.987252,
+      "l0_metric": "vmaf"
+    },
+    "-h5KF2SffqI-Scene-002": {
+      "signature": {
+        "size": 442592,
+        "mtime_ns": 1781969325291765300
+      },
+      "l0_vmaf": 97.47192,
+      "l0_metric": "vmaf"
+    },
+    "078634f1-0e81-455d-b771-3d35b65a2645": {
+      "signature": {
+        "size": 9228267,
+        "mtime_ns": 1781969645946585800
+      },
+      "l0_vmaf": 96.332306,
+      "l0_metric": "vmaf"
+    },
+    "0d86ddd51beff56fe35d01930cf345550f0f736e0104d18ff61ece6f310f0181": {
+      "signature": {
+        "size": 15806139,
+        "mtime_ns": 1781969804458037400
+      },
+      "l0_vmaf": 96.544968,
+      "l0_metric": "vmaf"
+    },
+    "UgC41rU9b9Y": {
+      "signature": {
+        "size": 4996121,
+        "mtime_ns": 1781971057143551000
+      },
+      "l0_vmaf": 98.471552,
+      "l0_metric": "vmaf"
+    },
+    "cpdQtLPIOwk": {
+      "signature": {
+        "size": 15602346,
+        "mtime_ns": 1781971248326427700
+      },
+      "l0_vmaf": 98.478449,
+      "l0_metric": "vmaf"
+    },
+    "026b20090ce9b010cf7618096799cfd304487812b0deee6df75c93e60879eede": {
+      "signature": {
+        "size": 20607252,
+        "mtime_ns": 1781969409319765200
+      },
+      "l0_vmaf": 97.979045,
+      "l0_metric": "vmaf"
+    },
+    "9db45598381e0ed707aef503fb5dd62a70ad7cc82a64e3b5912496855b3cd68f": {
+      "signature": {
+        "size": 47934709,
+        "mtime_ns": 1781970859659776100
+      },
+      "l0_vmaf": 68.766144,
+      "l0_metric": "vmaf"
+    },
+    "cd852b078e26b3349ecca73ae5387b135c738bcbe51055ab7bcc9d7dfe0b35e8": {
+      "signature": {
+        "size": 46749702,
+        "mtime_ns": 1781971285974285800
+      },
+      "l0_vmaf": 99.395491,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-aerial-view-of-a-green-forest-with-mountains-and-lakes-2796": {
+      "signature": {
+        "size": 12522581,
+        "mtime_ns": 1781971397389099200
+      },
+      "l0_vmaf": 94.053073,
+      "l0_metric": "vmaf"
+    },
+    "XvWHtLQfeEA": {
+      "signature": {
+        "size": 25900062,
+        "mtime_ns": 1781971137677904600
+      },
+      "l0_vmaf": 97.7396,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-slow-fly-over-the-sea-watching-the-sunset-50196": {
+      "signature": {
+        "size": 16332470,
+        "mtime_ns": 1781971723913528000
+      },
+      "l0_vmaf": 98.45769,
+      "l0_metric": "vmaf"
+    },
+    "9fe862a8723f6f4a6211571d8b5f12bf20773c15bba816788e2efe55a77221c6": {
+      "signature": {
+        "size": 83797239,
+        "mtime_ns": 1781971043798238700
+      },
+      "l0_vmaf": 67.477387,
+      "l0_metric": "vmaf"
+    },
+    "trimmed_chameleon": {
+      "signature": {
+        "size": 1953634,
+        "mtime_ns": 1781971908861336800
+      },
+      "l0_vmaf": 97.027107,
+      "l0_metric": "vmaf"
+    },
+    "flower_timelapse": {
+      "signature": {
+        "size": 19314481,
+        "mtime_ns": 1781971281903396500
+      },
+      "l0_vmaf": 96.43135,
+      "l0_metric": "vmaf"
+    },
+    "uxXs2ZTMjTY": {
+      "signature": {
+        "size": 5248440,
+        "mtime_ns": 1781971918951167300
+      },
+      "l0_vmaf": 97.589524,
+      "l0_metric": "vmaf"
+    },
+    "bf199f5a9fb55e983f5ebd3e0f71c0a22f8a60f0ed64cf007147ce99b779c745": {
+      "signature": {
+        "size": 14419627,
+        "mtime_ns": 1781971150194831400
+      },
+      "l0_vmaf": 98.179175,
+      "l0_metric": "vmaf"
+    },
+    "AhsulB4Vyis": {
+      "signature": {
+        "size": 6961809,
+        "mtime_ns": 1781970893764118100
+      },
+      "l0_vmaf": 95.945796,
+      "l0_metric": "vmaf"
+    },
+    "xn6DvOfRiuM": {
+      "signature": {
+        "size": 24383248,
+        "mtime_ns": 1781971957690837200
+      },
+      "l0_vmaf": 99.759142,
+      "l0_metric": "vmaf"
+    },
+    "pGP74wBiI3M": {
+      "signature": {
+        "size": 9305652,
+        "mtime_ns": 1781971918303358700
+      },
+      "l0_vmaf": 97.223993,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-a-boat-sailing-in-the-bay-1941": {
+      "signature": {
+        "size": 40551149,
+        "mtime_ns": 1781971392101454800
+      },
+      "l0_vmaf": 95.739187,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-snow-mountains-pine-covered-3330": {
+      "signature": {
+        "size": 36520826,
+        "mtime_ns": 1781971726334723900
+      },
+      "l0_vmaf": 99.713651,
+      "l0_metric": "vmaf"
+    },
+    "kjRyfnfO3Y0": {
+      "signature": {
+        "size": 22900466,
+        "mtime_ns": 1781971313667347600
+      },
+      "l0_vmaf": 97.265316,
+      "l0_metric": "vmaf"
+    },
+    "GZT_tKY-kuk": {
+      "signature": {
+        "size": 14587945,
+        "mtime_ns": 1781970963657817800
+      },
+      "l0_vmaf": 96.984777,
+      "l0_metric": "vmaf"
+    },
+    "a03bf97e01f0bc2e846f43f083cfbae2dce54b569e1fd0fb1ec1f36eea74e92e": {
+      "signature": {
+        "size": 3540953,
+        "mtime_ns": 1781971080941990000
+      },
+      "l0_vmaf": 98.310088,
+      "l0_metric": "vmaf"
+    },
+    "049ef89cb8c79fb0343cf272b2a82bf70441fc0a90e82e290a7d21c27122ca5e": {
+      "signature": {
+        "size": 54207418,
+        "mtime_ns": 1781969525471646600
+      },
+      "l0_vmaf": 96.559717,
+      "l0_metric": "vmaf"
+    },
+    "8Gzw-O3poco": {
+      "signature": {
+        "size": 19342430,
+        "mtime_ns": 1781970766154403300
+      },
+      "l0_vmaf": 96.977532,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-the-camera-slides-over-a-tranquil-creek-surrounded-by-a-50573": {
+      "signature": {
+        "size": 76180974,
+        "mtime_ns": 1781971910146749800
+      },
+      "l0_vmaf": 99.92339,
+      "l0_metric": "vmaf"
+    },
+    "GJ2M77Yz60c-Scene-025": {
+      "signature": {
+        "size": 1959440,
+        "mtime_ns": 1781970957823184500
+      },
+      "l0_vmaf": 97.14523,
+      "l0_metric": "vmaf"
+    },
+    "99b0cc918434a916d249970d99d8c5745ec04cd0b9a8034e933c9dcc1ff2d708": {
+      "signature": {
+        "size": 21571556,
+        "mtime_ns": 1781970804408441200
+      },
+      "l0_vmaf": 99.932758,
+      "l0_metric": "vmaf"
+    },
+    "0194a4b17be1456e056fe719534c3538004caf3585fbffa72b63d877bb86cc07": {
+      "signature": {
+        "size": 13173712,
+        "mtime_ns": 1781969359569360700
+      },
+      "l0_vmaf": 93.520581,
+      "l0_metric": "vmaf"
+    },
+    "6PvI5cezRfc": {
+      "signature": {
+        "size": 24417217,
+        "mtime_ns": 1781970747771298000
+      },
+      "l0_vmaf": 97.191832,
+      "l0_metric": "vmaf"
+    },
+    "JJQE1FcpsVY": {
+      "signature": {
+        "size": 17924358,
+        "mtime_ns": 1781970984395358500
+      },
+      "l0_vmaf": 98.422611,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-buses-and-cars-in-the-freeway-1945": {
+      "signature": {
+        "size": 13747801,
+        "mtime_ns": 1781971464353079600
+      },
+      "l0_vmaf": 95.911906,
+      "l0_metric": "vmaf"
+    },
+    "OQg2XLdpPEo": {
+      "signature": {
+        "size": 5327092,
+        "mtime_ns": 1781970994989740400
+      },
+      "l0_vmaf": 96.032895,
+      "l0_metric": "vmaf"
+    },
+    "139b62bf-aac2-4bbc-a083-f3fd682b7600": {
+      "signature": {
+        "size": 83819378,
+        "mtime_ns": 1781970145837954600
+      },
+      "l0_vmaf": 99.810334,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-mountainous-area-in-the-alps-4132": {
+      "signature": {
+        "size": 32810417,
+        "mtime_ns": 1781971653149586200
+      },
+      "l0_vmaf": 99.455526,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-a-mountain-silhouette-during-sunset-1902": {
+      "signature": {
+        "size": 6295755,
+        "mtime_ns": 1781971336573445700
+      },
+      "l0_vmaf": 95.134632,
+      "l0_metric": "vmaf"
+    },
+    "TDOn3uvgJFw": {
+      "signature": {
+        "size": 30801583,
+        "mtime_ns": 1781971044033799400
+      },
+      "l0_vmaf": 98.140968,
+      "l0_metric": "vmaf"
+    },
+    "9f922c70a01e3ffcc29810fe3e5072cc6095e62f3e7a98a92cb180af9dc99f38": {
+      "signature": {
+        "size": 31270984,
+        "mtime_ns": 1781970925649333900
+      },
+      "l0_vmaf": 84.719946,
+      "l0_metric": "vmaf"
+    },
+    "06ad429bc26cf88393f4c5f719fab9547d6e61b0aba94b597ad4c95c544bd982": {
+      "signature": {
+        "size": 14720210,
+        "mtime_ns": 1781969640326173200
+      },
+      "l0_vmaf": 94.695158,
+      "l0_metric": "vmaf"
+    },
+    "03a6033f78870fb40ac0dc6a99c9c4415c166c8ee8d0b5fb143f8e14ff5629e7": {
+      "signature": {
+        "size": 47639968,
+        "mtime_ns": 1781969504841547100
+      },
+      "l0_vmaf": 70.331522,
+      "l0_metric": "vmaf"
+    },
+    "1b4df6b9-2ad1-431b-a023-c6a855e26380": {
+      "signature": {
+        "size": 67121753,
+        "mtime_ns": 1781970219369542800
+      },
+      "l0_vmaf": 98.752691,
+      "l0_metric": "vmaf"
+    },
+    "ivtjNm9W3uE": {
+      "signature": {
+        "size": 4597730,
+        "mtime_ns": 1781971305775775400
+      },
+      "l0_vmaf": 96.231027,
+      "l0_metric": "vmaf"
+    },
+    "42d24cb41701851c6be7cf3f8837f79a496ea61b0c42fb769127a3aea80dfeba": {
+      "signature": {
+        "size": 40385816,
+        "mtime_ns": 1781970631165278700
+      },
+      "l0_vmaf": 97.50116,
+      "l0_metric": "vmaf"
+    },
+    "9bdc7eb29224f423a6f32fa8bf02a796a57112e959b99105684a7f4caad2c6f9": {
+      "signature": {
+        "size": 8775895,
+        "mtime_ns": 1781970810466682400
+      },
+      "l0_vmaf": 87.098701,
+      "l0_metric": "vmaf"
+    },
+    "JLuJmf4n_9k": {
+      "signature": {
+        "size": 1846449,
+        "mtime_ns": 1781970977455459800
+      },
+      "l0_vmaf": 96.479822,
+      "l0_metric": "vmaf"
+    },
+    "T6glKo63frM": {
+      "signature": {
+        "size": 1910601,
+        "mtime_ns": 1781971028577037500
+      },
+      "l0_vmaf": 95.813844,
+      "l0_metric": "vmaf"
+    },
+    "f166288b2285c5480fc00d1499c32d55b140c41b096f6d9d2374b7f25861f71a": {
+      "signature": {
+        "size": 61946900,
+        "mtime_ns": 1781971357990575000
+      },
+      "l0_vmaf": 86.622569,
+      "l0_metric": "vmaf"
+    },
+    "079c49caad217b9c52b5e7762fc0f54612129978b668fcbe4250bdf34db4153b": {
+      "signature": {
+        "size": 12606568,
+        "mtime_ns": 1781969677333827700
+      },
+      "l0_vmaf": 96.628458,
+      "l0_metric": "vmaf"
+    },
+    "34e542965f571c62415f95a684987f0ffe8c4b4e1c44d54bbfa4c1fc8a15af33": {
+      "signature": {
+        "size": 21862738,
+        "mtime_ns": 1781970511646028100
+      },
+      "l0_vmaf": 89.806933,
+      "l0_metric": "vmaf"
+    },
+    "lsAnXhlp8rc": {
+      "signature": {
+        "size": 26130911,
+        "mtime_ns": 1781971373972143400
+      },
+      "l0_vmaf": 97.900403,
+      "l0_metric": "vmaf"
+    },
+    "b7f5feda469369d592840a96572c0ca710068cb647de20bb3b5ac4eca662f3c3": {
+      "signature": {
+        "size": 26266847,
+        "mtime_ns": 1781971153642241100
+      },
+      "l0_vmaf": 96.163844,
+      "l0_metric": "vmaf"
+    },
+    "GpfZKNxxx7I": {
+      "signature": {
+        "size": 10861068,
+        "mtime_ns": 1781970974633825500
+      },
+      "l0_vmaf": 96.216715,
+      "l0_metric": "vmaf"
+    },
+    "045451d6-2916-4c07-8e47-7cfdaa579086": {
+      "signature": {
+        "size": 51506627,
+        "mtime_ns": 1781969632279615600
+      },
+      "l0_vmaf": 97.975797,
+      "l0_metric": "vmaf"
+    },
+    "6a7c8c08a674e459bed010822cca8f3700b34768ba0471423fd1becafe27e54c": {
+      "signature": {
+        "size": 15657553,
+        "mtime_ns": 1781970747712860300
+      },
+      "l0_vmaf": 88.10811,
+      "l0_metric": "vmaf"
+    },
+    "TGH0pnLXhHc": {
+      "signature": {
+        "size": 16241379,
+        "mtime_ns": 1781971041558368000
+      },
+      "l0_vmaf": 98.19086,
+      "l0_metric": "vmaf"
+    },
+    "d27dc0cd3ad48f43006e5fc76aabc5f03160942c37cf61424ff3285439241ad3": {
+      "signature": {
+        "size": 14586983,
+        "mtime_ns": 1781971245410146500
+      },
+      "l0_vmaf": 95.794607,
+      "l0_metric": "vmaf"
+    },
+    "XbBc-r_mPxk": {
+      "signature": {
+        "size": 49921605,
+        "mtime_ns": 1781971155302453300
+      },
+      "l0_vmaf": 99.035732,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-large-hill-covered-with-vegetation-in-a-timelapse-44648": {
+      "signature": {
+        "size": 4872043,
+        "mtime_ns": 1781971575989750400
+      },
+      "l0_vmaf": 95.548478,
+      "l0_metric": "vmaf"
+    },
+    "d0a0c9f7e57ec08dd861599498245dd87a9875d2745ac92709d0f3983a288f7e": {
+      "signature": {
+        "size": 26981639,
+        "mtime_ns": 1781971238116742300
+      },
+      "l0_vmaf": 89.845269,
+      "l0_metric": "vmaf"
+    },
+    "336713b4e11c28acfcca2d043567d3ccbd2aabf0bae07719e73df617df5a8d2e": {
+      "signature": {
+        "size": 15345990,
+        "mtime_ns": 1781970467916105200
+      },
+      "l0_vmaf": 81.061139,
+      "l0_metric": "vmaf"
+    },
+    "VqhoYG93Q9A": {
+      "signature": {
+        "size": 12974229,
+        "mtime_ns": 1781971072262726300
+      },
+      "l0_vmaf": 96.952905,
+      "l0_metric": "vmaf"
+    },
+    "66da8806175717ea9dad009d7d45a9176ca8cea0c7323f1a6774c6a2b6cd5b9f": {
+      "signature": {
+        "size": 4528623,
+        "mtime_ns": 1781970691998154300
+      },
+      "l0_vmaf": 95.966641,
+      "l0_metric": "vmaf"
+    },
+    "48281cf57e99e0397213037cb12737e1b4f419e543525856cc1c2b79cdd33dc9": {
+      "signature": {
+        "size": 19781285,
+        "mtime_ns": 1781970649357146000
+      },
+      "l0_vmaf": 88.486576,
+      "l0_metric": "vmaf"
+    },
+    "38a4946f2d2a0d2c159ba8608a4090b30372cc674d53bb08779de073d784d6ad": {
+      "signature": {
+        "size": 60731112,
+        "mtime_ns": 1781970710971426500
+      },
+      "l0_vmaf": 83.954115,
+      "l0_metric": "vmaf"
+    },
+    "347c172ea6baf0da7bb8c275bfae43eb498c443e36e6b3fe0b2874e756b387df": {
+      "signature": {
+        "size": 16778767,
+        "mtime_ns": 1781970488870633800
+      },
+      "l0_vmaf": 96.485334,
+      "l0_metric": "vmaf"
+    },
+    "ac267a9afec091437997e2bd72231d72ccaabbc46ec7127c09968ec2a57accfa": {
+      "signature": {
+        "size": 14418100,
+        "mtime_ns": 1781971084961740100
+      },
+      "l0_vmaf": 99.184995,
+      "l0_metric": "vmaf"
+    },
+    "9ee86a024543e1403d3a66fcd79f0c5232f17f6c05085907bd488a02e7e3b816": {
+      "signature": {
+        "size": 66363777,
+        "mtime_ns": 1781971039830529400
+      },
+      "l0_vmaf": 90.410035,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-aerial-view-of-a-rocky-mountain-49757": {
+      "signature": {
+        "size": 12249861,
+        "mtime_ns": 1781971416978916900
+      },
+      "l0_vmaf": 95.297328,
+      "l0_metric": "vmaf"
+    },
+    "078b33d5-2f4c-40a1-b710-cdd368a19ff0": {
+      "signature": {
+        "size": 156578288,
+        "mtime_ns": 1781969746271736300
+      },
+      "l0_vmaf": 98.882061,
+      "l0_metric": "vmaf"
+    },
+    "ad4TeIAtNzA": {
+      "signature": {
+        "size": 15914697,
+        "mtime_ns": 1781971088076401100
+      },
+      "l0_vmaf": 97.649219,
+      "l0_metric": "vmaf"
+    },
+    "175a0b37b0df92145bc6c944a7d0c2dd0c0b3dcefaafbf7d9ff6534f344cce4f": {
+      "signature": {
+        "size": 48094050,
+        "mtime_ns": 1781970190770364800
+      },
+      "l0_vmaf": 82.791115,
+      "l0_metric": "vmaf"
+    },
+    "fdjV8QOpGnU": {
+      "signature": {
+        "size": 4872069,
+        "mtime_ns": 1781971270275637600
+      },
+      "l0_vmaf": 93.963402,
+      "l0_metric": "vmaf"
+    },
+    "67a18b485fa421df3a2062234af821b731b8a06b912669042576c3c198ecad36": {
+      "signature": {
+        "size": 9986555,
+        "mtime_ns": 1781970698119338200
+      },
+      "l0_vmaf": 92.187144,
+      "l0_metric": "vmaf"
+    },
+    "06188b26e8e1d1e4cc6dd826a38ae5c0d7dad77d3fd925d9ea8a088b2c08e48c": {
+      "signature": {
+        "size": 51431079,
+        "mtime_ns": 1781969631724522600
+      },
+      "l0_vmaf": 90.571054,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-hot-and-arid-relief-in-an-aerial-shot-41081": {
+      "signature": {
+        "size": 38925492,
+        "mtime_ns": 1781971629286698400
+      },
+      "l0_vmaf": 94.860731,
+      "l0_metric": "vmaf"
+    },
+    "01ef21edc2f00b3972f6d0a16ecaff670aeb73a3b50fbf349a10812ab506336e": {
+      "signature": {
+        "size": 46534424,
+        "mtime_ns": 1781969494607111500
+      },
+      "l0_vmaf": 86.979962,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-morning-training-in-the-forest-554": {
+      "signature": {
+        "size": 25012919,
+        "mtime_ns": 1781971587520842400
+      },
+      "l0_vmaf": 96.120006,
+      "l0_metric": "vmaf"
+    },
+    "d360fe75d0cb8be9c59953cb21939d2055e191617ebeabbdf9a41c6e21bf68c0": {
+      "signature": {
+        "size": 20819729,
+        "mtime_ns": 1781971257198580600
+      },
+      "l0_vmaf": 96.858361,
+      "l0_metric": "vmaf"
+    },
+    "cf87bd5d23a43fb823a230639f5b3a44b3480983bee9b8d5f5ad5e1b700a281d": {
+      "signature": {
+        "size": 11601894,
+        "mtime_ns": 1781971177757347800
+      },
+      "l0_vmaf": 89.301924,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-aerial-look-at-a-natural-landscape-on-a-sunny-day-26079": {
+      "signature": {
+        "size": 13159245,
+        "mtime_ns": 1781971347071328800
+      },
+      "l0_vmaf": 97.851994,
+      "l0_metric": "vmaf"
+    },
+    "07d2599c92fe1eae18854021f5caa0c01b5b94d82458f945dd1128054d3802d3": {
+      "signature": {
+        "size": 7985415,
+        "mtime_ns": 1781969670024337900
+      },
+      "l0_vmaf": 97.472208,
+      "l0_metric": "vmaf"
+    },
+    "1f26dbc3d5068b3beeba0a580f07f5198a7a4a854235f80cc46727ec341338eb": {
+      "signature": {
+        "size": 16545175,
+        "mtime_ns": 1781970317230007600
+      },
+      "l0_vmaf": 95.555517,
+      "l0_metric": "vmaf"
+    },
+    "4iF6QhaqyMI": {
+      "signature": {
+        "size": 42804466,
+        "mtime_ns": 1781970672749700800
+      },
+      "l0_vmaf": 97.174076,
+      "l0_metric": "vmaf"
+    },
+    "0beba05173a532b07b97ff65d1f79c52c96b55ac05317a611b62898380edaead": {
+      "signature": {
+        "size": 18718215,
+        "mtime_ns": 1781969775964973700
+      },
+      "l0_vmaf": 97.20976,
+      "l0_metric": "vmaf"
+    },
+    "0a7c1b9a-6c98-4f74-a8ad-3f06689d0146": {
+      "signature": {
+        "size": 63586974,
+        "mtime_ns": 1781969916830048100
+      },
+      "l0_vmaf": 97.1596,
+      "l0_metric": "vmaf"
+    },
+    "sGWzyqUaIec": {
+      "signature": {
+        "size": 21641770,
+        "mtime_ns": 1781971965397191200
+      },
+      "l0_vmaf": 97.287657,
+      "l0_metric": "vmaf"
+    },
+    "403144ffed6a50c589dd2b808c3c8a4ca63c2ecf46e2268e88c83a8bc7583d6e": {
+      "signature": {
+        "size": 177840824,
+        "mtime_ns": 1781970711989930600
+      },
+      "l0_vmaf": 97.760443,
+      "l0_metric": "vmaf"
+    },
+    "KEIu6PtFwb8": {
+      "signature": {
+        "size": 77897131,
+        "mtime_ns": 1781971152441098700
+      },
+      "l0_vmaf": 97.091657,
+      "l0_metric": "vmaf"
+    },
+    "woman_run": {
+      "signature": {
+        "size": 4897397,
+        "mtime_ns": 1781971932304899700
+      },
+      "l0_vmaf": 97.502281,
+      "l0_metric": "vmaf"
+    },
+    "03551c71-b8ec-4a5d-9f41-5543e2fcf567": {
+      "signature": {
+        "size": 58968304,
+        "mtime_ns": 1781969499653207300
+      },
+      "l0_vmaf": 99.413115,
+      "l0_metric": "vmaf"
+    },
+    "bTVp2d7uIJM": {
+      "signature": {
+        "size": 16500856,
+        "mtime_ns": 1781971121033159700
+      },
+      "l0_vmaf": 98.920871,
+      "l0_metric": "vmaf"
+    },
+    "X6no8j23pgY": {
+      "signature": {
+        "size": 5292897,
+        "mtime_ns": 1781971065671664400
+      },
+      "l0_vmaf": 99.322696,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-observatory-on-top-of-a-mountain-range-4365": {
+      "signature": {
+        "size": 35195439,
+        "mtime_ns": 1781971619980481400
+      },
+      "l0_vmaf": 99.033589,
+      "l0_metric": "vmaf"
+    },
+    "BxFpjqse5bs": {
+      "signature": {
+        "size": 3307663,
+        "mtime_ns": 1781970923584052500
+      },
+      "l0_vmaf": 96.683486,
+      "l0_metric": "vmaf"
+    },
+    "12929de6-287f-4751-b741-4c98d59d898b": {
+      "signature": {
+        "size": 77666579,
+        "mtime_ns": 1781970061272910800
+      },
+      "l0_vmaf": 99.091814,
+      "l0_metric": "vmaf"
+    },
+    "0588d303c8fefa875eae1d7fd03b3e2f0c5f6d7c5e21d9955d2aa07b024cc3aa": {
+      "signature": {
+        "size": 27224472,
+        "mtime_ns": 1781969597520893300
+      },
+      "l0_vmaf": 87.316962,
+      "l0_metric": "vmaf"
+    },
+    "6c5d8a3ac96e65af7693d43fce8e385c27f6f427f5c1da65024d1ac2390c2373": {
+      "signature": {
+        "size": 15771279,
+        "mtime_ns": 1781970753948398600
+      },
+      "l0_vmaf": 90.749364,
+      "l0_metric": "vmaf"
+    },
+    "nnBOuwpXe5k": {
+      "signature": {
+        "size": 1870651,
+        "mtime_ns": 1781971888501493600
+      },
+      "l0_vmaf": 96.478584,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-aerial-view-of-the-lush-forest-on-a-sunny-day-50584": {
+      "signature": {
+        "size": 21544484,
+        "mtime_ns": 1781971478077247700
+      },
+      "l0_vmaf": 99.471278,
+      "l0_metric": "vmaf"
+    },
+    "384e796d4dd07be387c10d6aa813e7c31d35c19cdd1a298d4677569f162b61cd": {
+      "signature": {
+        "size": 35389666,
+        "mtime_ns": 1781970557202152100
+      },
+      "l0_vmaf": 95.699168,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-aerial-tour-over-a-mountainous-landscape-44608": {
+      "signature": {
+        "size": 9700270,
+        "mtime_ns": 1781971389440849100
+      },
+      "l0_vmaf": 96.460477,
+      "l0_metric": "vmaf"
+    },
+    "V8VIw0fk4X0": {
+      "signature": {
+        "size": 6461441,
+        "mtime_ns": 1781971058348966200
+      },
+      "l0_vmaf": 97.877816,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-woman-and-man-hanging-out-on-a-sunny-beach-44535": {
+      "signature": {
+        "size": 10232368,
+        "mtime_ns": 1781971853622845100
+      },
+      "l0_vmaf": 99.255297,
+      "l0_metric": "vmaf"
+    },
+    "169c6ccfc46533f14e169e619a5bc4291a5c6a4bab89e9b0882412a2bf21ed49": {
+      "signature": {
+        "size": 29407530,
+        "mtime_ns": 1781970052832225100
+      },
+      "l0_vmaf": 96.761047,
+      "l0_metric": "vmaf"
+    },
+    "DztGppJaqTs": {
+      "signature": {
+        "size": 13518353,
+        "mtime_ns": 1781970944941901100
+      },
+      "l0_vmaf": 92.20652,
+      "l0_metric": "vmaf"
+    },
+    "02HcrLoOI74": {
+      "signature": {
+        "size": 1009979,
+        "mtime_ns": 1781969417243132400
+      },
+      "l0_vmaf": 96.774243,
+      "l0_metric": "vmaf"
+    },
+    "2d551e70cd8fddffbc63ac6c6b3741cfd1d11db1ed37fa3508c42c1ec9e1f99d": {
+      "signature": {
+        "size": 73334759,
+        "mtime_ns": 1781970528215049900
+      },
+      "l0_vmaf": 99.990892,
+      "l0_metric": "vmaf"
+    },
+    "9d94793bc93597d21cc2cd5fcbe0a611d06dafc0dbf8e93a887df5a5972a82b4": {
+      "signature": {
+        "size": 34932264,
+        "mtime_ns": 1781970859534140300
+      },
+      "l0_vmaf": 90.279446,
+      "l0_metric": "vmaf"
+    },
+    "D7MhgeV9yA8": {
+      "signature": {
+        "size": 3581309,
+        "mtime_ns": 1781970937434380900
+      },
+      "l0_vmaf": 97.666643,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-earth-and-rock-texture-of-a-mountain-in-arid-climate-49784": {
+      "signature": {
+        "size": 19454651,
+        "mtime_ns": 1781971471901815200
+      },
+      "l0_vmaf": 99.969059,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-old-abandoned-and-destroyed-cabin-in-the-undergrowth-5297": {
+      "signature": {
+        "size": 59646864,
+        "mtime_ns": 1781971697930095600
+      },
+      "l0_vmaf": 99.887076,
+      "l0_metric": "vmaf"
+    },
+    "9e5aea72d4bc6a0288406b751517c4843da8575da7b93c5dfbb3139047147f84": {
+      "signature": {
+        "size": 39361586,
+        "mtime_ns": 1781970860679720900
+      },
+      "l0_vmaf": 67.763114,
+      "l0_metric": "vmaf"
+    },
+    "0129a0977087de3b640630dab1c9d1fed91e5aa1cd9593134619781f9f3799cf": {
+      "signature": {
+        "size": 27890163,
+        "mtime_ns": 1781969349816769400
+      },
+      "l0_vmaf": 90.506419,
+      "l0_metric": "vmaf"
+    },
+    "9f512a313a1c410b1898a8d6e0df2b09cdf254b7e8ca7e20324e5c38134c2d36": {
+      "signature": {
+        "size": 140319995,
+        "mtime_ns": 1781971015684265800
+      },
+      "l0_vmaf": 90.143104,
+      "l0_metric": "vmaf"
+    },
+    "38a84311612d77ce778231f2a3b9aa86dbede4a512b34fe6c58b7536c80173a3": {
+      "signature": {
+        "size": 48597047,
+        "mtime_ns": 1781970673846079000
+      },
+      "l0_vmaf": 83.600034,
+      "l0_metric": "vmaf"
+    },
+    "XNK5oahmw3I": {
+      "signature": {
+        "size": 4107992,
+        "mtime_ns": 1781971066705712800
+      },
+      "l0_vmaf": 95.526029,
+      "l0_metric": "vmaf"
+    },
+    "TICY1LdiwO4": {
+      "signature": {
+        "size": 7851876,
+        "mtime_ns": 1781971044397841700
+      },
+      "l0_vmaf": 95.961888,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-plain-between-mountains-in-an-arid-climate-49776": {
+      "signature": {
+        "size": 15157759,
+        "mtime_ns": 1781971637928750000
+      },
+      "l0_vmaf": 96.814981,
+      "l0_metric": "vmaf"
+    },
+    "lxUhtNrk11M": {
+      "signature": {
+        "size": 4158094,
+        "mtime_ns": 1781971319157478200
+      },
+      "l0_vmaf": 96.796942,
+      "l0_metric": "vmaf"
+    },
+    "GJ2M77Yz60c-Scene-063": {
+      "signature": {
+        "size": 1403825,
+        "mtime_ns": 1781970956080758000
+      },
+      "l0_vmaf": 98.277336,
+      "l0_metric": "vmaf"
+    },
+    "icnderK7yWE": {
+      "signature": {
+        "size": 6883761,
+        "mtime_ns": 1781971299717777800
+      },
+      "l0_vmaf": 96.586489,
+      "l0_metric": "vmaf"
+    },
+    "1e5ca2af-3f1b-40d5-b3a7-d712ac4b5065": {
+      "signature": {
+        "size": 59695813,
+        "mtime_ns": 1781970363870789300
+      },
+      "l0_vmaf": 95.740665,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-blue-sky-and-blue-sea-1959": {
+      "signature": {
+        "size": 27799503,
+        "mtime_ns": 1781971426829327700
+      },
+      "l0_vmaf": 96.359279,
+      "l0_metric": "vmaf"
+    },
+    "3460c43afc4e05a0e7e989c8506097eb533f6b9c60ce1fe3707090f10747bdd9": {
+      "signature": {
+        "size": 146517054,
+        "mtime_ns": 1781970573511609300
+      },
+      "l0_vmaf": 99.056669,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-dirt-road-that-crosses-a-forest-from-above-41384": {
+      "signature": {
+        "size": 78046198,
+        "mtime_ns": 1781971620223911800
+      },
+      "l0_vmaf": 99.637309,
+      "l0_metric": "vmaf"
+    },
+    "12cc8ad3-5cee-457f-8657-1db8ed812558": {
+      "signature": {
+        "size": 78766406,
+        "mtime_ns": 1781970081715303400
+      },
+      "l0_vmaf": 98.621624,
+      "l0_metric": "vmaf"
+    },
+    "38971cd80e7902dcf92f21e8bfc1a858816740933a1f1c97bcddf72fdef0e896": {
+      "signature": {
+        "size": 27918833,
+        "mtime_ns": 1781970570213206000
+      },
+      "l0_vmaf": 88.757474,
+      "l0_metric": "vmaf"
+    },
+    "6aO_lMv4-34": {
+      "signature": {
+        "size": 21079455,
+        "mtime_ns": 1781970779518296800
+      },
+      "l0_vmaf": 99.424097,
+      "l0_metric": "vmaf"
+    },
+    "SWnpfA-kbhQ": {
+      "signature": {
+        "size": 21595597,
+        "mtime_ns": 1781971057524906700
+      },
+      "l0_vmaf": 98.891988,
+      "l0_metric": "vmaf"
+    },
+    "0d8a3e5c-4263-4f80-b32d-39d4f33008ba": {
+      "signature": {
+        "size": 63150124,
+        "mtime_ns": 1781969945152883500
+      },
+      "l0_vmaf": 96.333613,
+      "l0_metric": "vmaf"
+    },
+    "Aq1rYSOiUsQ": {
+      "signature": {
+        "size": 12554932,
+        "mtime_ns": 1781970900191903900
+      },
+      "l0_vmaf": 96.326501,
+      "l0_metric": "vmaf"
+    },
+    "y3bYL7OiIX8": {
+      "signature": {
+        "size": 19703065,
+        "mtime_ns": 1781971955224511600
+      },
+      "l0_vmaf": 97.96389,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-clouds-moving-gently-with-the-wind-in-the-blue-sky-26109": {
+      "signature": {
+        "size": 10544964,
+        "mtime_ns": 1781971466666985700
+      },
+      "l0_vmaf": 96.478168,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-clouds-passing-over-the-moon-3147": {
+      "signature": {
+        "size": 6812006,
+        "mtime_ns": 1781971451839036300
+      },
+      "l0_vmaf": 95.080404,
+      "l0_metric": "vmaf"
+    },
+    "Fwo5TC8yvnY": {
+      "signature": {
+        "size": 7060135,
+        "mtime_ns": 1781970953069275200
+      },
+      "l0_vmaf": 97.02995,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-river-in-a-snowy-forest-in-canada-3307": {
+      "signature": {
+        "size": 43386872,
+        "mtime_ns": 1781971644975737500
+      },
+      "l0_vmaf": 99.777878,
+      "l0_metric": "vmaf"
+    },
+    "1aa28dec-e81d-4a76-b808-b804efaae529": {
+      "signature": {
+        "size": 77075596,
+        "mtime_ns": 1781970266488735400
+      },
+      "l0_vmaf": 95.857702,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-aerial-view-of-a-green-field-with-rivers-2790": {
+      "signature": {
+        "size": 25785353,
+        "mtime_ns": 1781971419263744400
+      },
+      "l0_vmaf": 98.787341,
+      "l0_metric": "vmaf"
+    },
+    "66aeb35431c38759e89be486107abc204f378f16461fea5a1269144a9eed9bf5": {
+      "signature": {
+        "size": 24007157,
+        "mtime_ns": 1781970682243873000
+      },
+      "l0_vmaf": 55.559127,
+      "l0_metric": "vmaf"
+    },
+    "fruit_bowl": {
+      "signature": {
+        "size": 9120367,
+        "mtime_ns": 1781971291864368000
+      },
+      "l0_vmaf": 97.889472,
+      "l0_metric": "vmaf"
+    },
+    "3f2d96f9ce8d92cda062fd312a0966fdd397fcd7ca50ca868159ec1753cd059a": {
+      "signature": {
+        "size": 47341446,
+        "mtime_ns": 1781970693990988300
+      },
+      "l0_vmaf": 89.827978,
+      "l0_metric": "vmaf"
+    },
+    "bc4a38d03b05f8856d94273d74ba4739b4e0112ce4e7d51d0148569716ab70b1": {
+      "signature": {
+        "size": 13089227,
+        "mtime_ns": 1781971118918126700
+      },
+      "l0_vmaf": 98.011963,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-landscape-seen-from-above-covered-by-mist-39710": {
+      "signature": {
+        "size": 7170919,
+        "mtime_ns": 1781971572826891600
+      },
+      "l0_vmaf": 94.508557,
+      "l0_metric": "vmaf"
+    },
+    "whnjhhngD50": {
+      "signature": {
+        "size": 18983513,
+        "mtime_ns": 1781971967020802800
+      },
+      "l0_vmaf": 99.921832,
+      "l0_metric": "vmaf"
+    },
+    "izJHfIapEAs": {
+      "signature": {
+        "size": 15236027,
+        "mtime_ns": 1781971310294539000
+      },
+      "l0_vmaf": 98.152556,
+      "l0_metric": "vmaf"
+    },
+    "ZFrmuQpunYY": {
+      "signature": {
+        "size": 10554457,
+        "mtime_ns": 1781971100443457200
+      },
+      "l0_vmaf": 98.897209,
+      "l0_metric": "vmaf"
+    },
+    "0051a756-bce3-4cf2-adb2-3c4b5cde6711": {
+      "signature": {
+        "size": 71648320,
+        "mtime_ns": 1781969481495083200
+      },
+      "l0_vmaf": 99.096072,
+      "l0_metric": "vmaf"
+    },
+    "kGjTAjkJF58": {
+      "signature": {
+        "size": 2129538,
+        "mtime_ns": 1781971307655862800
+      },
+      "l0_vmaf": 96.44195,
+      "l0_metric": "vmaf"
+    },
+    "lOaoPQYgGDI": {
+      "signature": {
+        "size": 3746625,
+        "mtime_ns": 1781971312202232700
+      },
+      "l0_vmaf": 97.302867,
+      "l0_metric": "vmaf"
+    },
+    "B454h1n5Lrs": {
+      "signature": {
+        "size": 80614404,
+        "mtime_ns": 1781971066814557400
+      },
+      "l0_vmaf": 98.544008,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-sunny-coastline-of-a-city-in-an-aerial-panoramic-view-50180": {
+      "signature": {
+        "size": 17486572,
+        "mtime_ns": 1781971736250302000
+      },
+      "l0_vmaf": 97.653528,
+      "l0_metric": "vmaf"
+    },
+    "S4Akuqxr8wY": {
+      "signature": {
+        "size": 4889214,
+        "mtime_ns": 1781971015835473300
+      },
+      "l0_vmaf": 96.685112,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-rock-formations-of-a-beach-where-the-waves-break-50271": {
+      "signature": {
+        "size": 85082958,
+        "mtime_ns": 1781971799477388100
+      },
+      "l0_vmaf": 99.650191,
+      "l0_metric": "vmaf"
+    },
+    "041b9423-9695-45cb-bc58-266af7f91039": {
+      "signature": {
+        "size": 35794537,
+        "mtime_ns": 1781969589698019400
+      },
+      "l0_vmaf": 97.602008,
+      "l0_metric": "vmaf"
+    },
+    "35ac74e3c3f19a9ff1c3f40f478c19f30e4a18e888d15a65c2356bd07dcb7dea": {
+      "signature": {
+        "size": 62423895,
+        "mtime_ns": 1781970546885729900
+      },
+      "l0_vmaf": 83.662041,
+      "l0_metric": "vmaf"
+    },
+    "11fb6f55-4bf0-4992-ad15-d30a51447ab3": {
+      "signature": {
+        "size": 34529585,
+        "mtime_ns": 1781969995406071300
+      },
+      "l0_vmaf": 98.170109,
+      "l0_metric": "vmaf"
+    },
+    "H3omypfoz6E": {
+      "signature": {
+        "size": 4961293,
+        "mtime_ns": 1781970970108200200
+      },
+      "l0_vmaf": 99.572157,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-landscape-of-a-large-lake-during-sunset-from-the-air-4998": {
+      "signature": {
+        "size": 12367589,
+        "mtime_ns": 1781971568788903300
+      },
+      "l0_vmaf": 95.889399,
+      "l0_metric": "vmaf"
+    },
+    "9ba8afcf5ed548c0b675a867970350d61b4434b2acc0e8c667f4af90d128a649": {
+      "signature": {
+        "size": 15023793,
+        "mtime_ns": 1781970812376922200
+      },
+      "l0_vmaf": 98.087733,
+      "l0_metric": "vmaf"
+    },
+    "0995654d528c5f3fac52cd2dd7a0602d22b8305f7ba17e1cedf062d44a90454e": {
+      "signature": {
+        "size": 17370762,
+        "mtime_ns": 1781969712487597900
+      },
+      "l0_vmaf": 96.754697,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-woman-reading-quietly-on-a-beach-44529": {
+      "signature": {
+        "size": 13038099,
+        "mtime_ns": 1781971889724788600
+      },
+      "l0_vmaf": 99.303498,
+      "l0_metric": "vmaf"
+    },
+    "00791d9d5f0e4ca608e083c776d331f58e0a92b9a249919ea07199d8709eeacd": {
+      "signature": {
+        "size": 35847411,
+        "mtime_ns": 1781969357565617100
+      },
+      "l0_vmaf": 83.902762,
+      "l0_metric": "vmaf"
+    },
+    "145b2a5d-3ed9-41e2-b5af-24de3045d7c2": {
+      "signature": {
+        "size": 167496065,
+        "mtime_ns": 1781970144496378400
+      },
+      "l0_vmaf": 99.969836,
+      "l0_metric": "vmaf"
+    },
+    "055ba601-c243-4d4a-8a2c-694a5c88824c": {
+      "signature": {
+        "size": 40453391,
+        "mtime_ns": 1781969641626069700
+      },
+      "l0_vmaf": 98.284587,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-woman-walking-on-the-beach-1111": {
+      "signature": {
+        "size": 17304355,
+        "mtime_ns": 1781971888080450100
+      },
+      "l0_vmaf": 97.296651,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-rocky-mountains-in-the-forest-4304": {
+      "signature": {
+        "size": 68774468,
+        "mtime_ns": 1781971783640001400
+      },
+      "l0_vmaf": 99.365017,
+      "l0_metric": "vmaf"
+    },
+    "198a7531-64d0-4bb4-ad52-042a0f0a0705": {
+      "signature": {
+        "size": 65307621,
+        "mtime_ns": 1781970266468213900
+      },
+      "l0_vmaf": 95.864311,
+      "l0_metric": "vmaf"
+    },
+    "2920150310a1dc4c0c4ce8640e55e41d06478504d6396531d81d8bf47e9fb25a": {
+      "signature": {
+        "size": 16042626,
+        "mtime_ns": 1781970422412062600
+      },
+      "l0_vmaf": 94.758168,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-mountain-sunset-on-a-foggy-day-2124": {
+      "signature": {
+        "size": 5636273,
+        "mtime_ns": 1781971591468713000
+      },
+      "l0_vmaf": 95.274741,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-flying-over-a-tranquil-creek-surrounded-by-a-lush-jungle-50572": {
+      "signature": {
+        "size": 40739988,
+        "mtime_ns": 1781971548545205700
+      },
+      "l0_vmaf": 99.98075,
+      "l0_metric": "vmaf"
+    },
+    "17f2e8c9-ace4-48ff-9ef9-643715905be0": {
+      "signature": {
+        "size": 81698525,
+        "mtime_ns": 1781970264652806400
+      },
+      "l0_vmaf": 99.851609,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-view-of-the-blue-sky-in-a-desert-while-a-42407": {
+      "signature": {
+        "size": 10542370,
+        "mtime_ns": 1781971805868567400
+      },
+      "l0_vmaf": 97.139759,
+      "l0_metric": "vmaf"
+    },
+    "-h5KF2SffqI-Scene-023": {
+      "signature": {
+        "size": 780157,
+        "mtime_ns": 1781969326856843500
+      },
+      "l0_vmaf": 99.09714,
+      "l0_metric": "vmaf"
+    },
+    "01f812c8-a0ed-42aa-8c3e-71eed10c9323": {
+      "signature": {
+        "size": 181014634,
+        "mtime_ns": 1781969508744879900
+      },
+      "l0_vmaf": 99.332743,
+      "l0_metric": "vmaf"
+    },
+    "28c70d8f825127ef2e7d6845d4675e70a98a3e514b17731500a83a11ceea42fe": {
+      "signature": {
+        "size": 48502868,
+        "mtime_ns": 1781970486659453900
+      },
+      "l0_vmaf": 97.664155,
+      "l0_metric": "vmaf"
+    },
+    "6LArJvpd2Bs": {
+      "signature": {
+        "size": 3683018,
+        "mtime_ns": 1781970741381436700
+      },
+      "l0_vmaf": 96.731921,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-view-of-the-sea-and-the-horizon-from-a-rocky-50239": {
+      "signature": {
+        "size": 20999541,
+        "mtime_ns": 1781971833332347600
+      },
+      "l0_vmaf": 98.020517,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-beautiful-wet-and-green-panorama-taken-from-above-5360": {
+      "signature": {
+        "size": 10724127,
+        "mtime_ns": 1781971422621832700
+      },
+      "l0_vmaf": 96.613864,
+      "l0_metric": "vmaf"
+    },
+    "051d3f7a02e61ee18b643423eda836e320cdf1ac8c7415136ed7c24019926d6a": {
+      "signature": {
+        "size": 71215428,
+        "mtime_ns": 1781969702571688200
+      },
+      "l0_vmaf": 87.776615,
+      "l0_metric": "vmaf"
+    },
+    "G_gl8v7-tIQ": {
+      "signature": {
+        "size": 6460661,
+        "mtime_ns": 1781970965871850100
+      },
+      "l0_vmaf": 98.200314,
+      "l0_metric": "vmaf"
+    },
+    "cff322e9169923dee895cee2a66f774281d8d23ed08fcf16533a7819dbc12e18": {
+      "signature": {
+        "size": 85332823,
+        "mtime_ns": 1781971381388458100
+      },
+      "l0_vmaf": 99.46429,
+      "l0_metric": "vmaf"
+    },
+    "01c54410af0ecbbb38174b72eca4edc9d77a1066472581112df13200f794c0b4": {
+      "signature": {
+        "size": 7425487,
+        "mtime_ns": 1781969357515385200
+      },
+      "l0_vmaf": 96.987567,
+      "l0_metric": "vmaf"
+    },
+    "cfb1544044037084cf56bef26304909e2fbc0e0fa2daf786ccf706f2c4559ba0": {
+      "signature": {
+        "size": 66697109,
+        "mtime_ns": 1781971287326218300
+      },
+      "l0_vmaf": 84.61501,
+      "l0_metric": "vmaf"
+    },
+    "cda87daac0b965f06e69418477fc0f25d53c5f591a74539d0a1e8fefabf678b1": {
+      "signature": {
+        "size": 19223427,
+        "mtime_ns": 1781971203318298300
+      },
+      "l0_vmaf": 98.783095,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-aerial-view-of-a-tourist-port-during-sunset-40079": {
+      "signature": {
+        "size": 16105149,
+        "mtime_ns": 1781971406339152400
+      },
+      "l0_vmaf": 95.429533,
+      "l0_metric": "vmaf"
+    },
+    "Q8woElE55fE": {
+      "signature": {
+        "size": 14271918,
+        "mtime_ns": 1781971009630088500
+      },
+      "l0_vmaf": 97.308979,
+      "l0_metric": "vmaf"
+    },
+    "0ece1a2a-2da0-4b28-ac8c-bf9f04c0d17c": {
+      "signature": {
+        "size": 53818593,
+        "mtime_ns": 1781969887884245600
+      },
+      "l0_vmaf": 99.24737,
+      "l0_metric": "vmaf"
+    },
+    "wY-sTDIM6LY": {
+      "signature": {
+        "size": 15018404,
+        "mtime_ns": 1781971928394473600
+      },
+      "l0_vmaf": 97.246175,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-aerial-view-of-a-wooded-landscape-with-a-road-2793": {
+      "signature": {
+        "size": 13555336,
+        "mtime_ns": 1781971417443241400
+      },
+      "l0_vmaf": 94.892912,
+      "l0_metric": "vmaf"
+    },
+    "20b4297f5fdb075ac95891bab9c245ecb8e2399eea8031b3be2929bf429e3402": {
+      "signature": {
+        "size": 27542153,
+        "mtime_ns": 1781970402709276500
+      },
+      "l0_vmaf": 95.636955,
+      "l0_metric": "vmaf"
+    },
+    "13c53bf9-7737-4ced-a33c-07c9e70425b5": {
+      "signature": {
+        "size": 63747431,
+        "mtime_ns": 1781969993141453000
+      },
+      "l0_vmaf": 96.259801,
+      "l0_metric": "vmaf"
+    },
+    "v6h0z8EI1fA": {
+      "signature": {
+        "size": 9919233,
+        "mtime_ns": 1781971943461104200
+      },
+      "l0_vmaf": 96.810199,
+      "l0_metric": "vmaf"
+    },
+    "TzTI7IBbHIc": {
+      "signature": {
+        "size": 43719284,
+        "mtime_ns": 1781971071698309200
+      },
+      "l0_vmaf": 95.443727,
+      "l0_metric": "vmaf"
+    },
+    "3591935d57fddd9b6c135372a78436a8ecc13fe8299d39fb0877c615f77cb192": {
+      "signature": {
+        "size": 73033111,
+        "mtime_ns": 1781970631121247700
+      },
+      "l0_vmaf": 91.335218,
+      "l0_metric": "vmaf"
+    },
+    "67a7ff45d63c7378f3dcfa4d21e55efd9b79351237680b01b1dfd8e058c5a824": {
+      "signature": {
+        "size": 32329066,
+        "mtime_ns": 1781970737259250200
+      },
+      "l0_vmaf": 84.608483,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-paradisiac-beach-with-rock-formations-4254": {
+      "signature": {
+        "size": 19226037,
+        "mtime_ns": 1781971652711498300
+      },
+      "l0_vmaf": 96.468864,
+      "l0_metric": "vmaf"
+    },
+    "0a248b255cf5552c92879c40b74ee613b665d1cab2c6ea320b28eee18af13700": {
+      "signature": {
+        "size": 28695736,
+        "mtime_ns": 1781969759369440700
+      },
+      "l0_vmaf": 96.475957,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-cable-car-tower-in-the-swiss-alps-4435": {
+      "signature": {
+        "size": 46866084,
+        "mtime_ns": 1781971441665844700
+      },
+      "l0_vmaf": 96.327672,
+      "l0_metric": "vmaf"
+    },
+    "00417394ab50099ad1ed012ceb3af0f705c7775927c478dfbcf1a2f6e64ea00c": {
+      "signature": {
+        "size": 51842345,
+        "mtime_ns": 1781969454106873400
+      },
+      "l0_vmaf": 58.147617,
+      "l0_metric": "vmaf"
+    },
+    "11df526aeaab7e7bc807b048c410dc2be9892add9eb446ec6edb130f7d101ad9": {
+      "signature": {
+        "size": 136583072,
+        "mtime_ns": 1781970046670023900
+      },
+      "l0_vmaf": 87.167587,
+      "l0_metric": "vmaf"
+    },
+    "JVR6NyEyDu8": {
+      "signature": {
+        "size": 10124280,
+        "mtime_ns": 1781970981331271200
+      },
+      "l0_vmaf": 96.85212,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-heavenly-sunny-estuary-in-an-aerial-shot-50221": {
+      "signature": {
+        "size": 20554234,
+        "mtime_ns": 1781971547680166200
+      },
+      "l0_vmaf": 96.10803,
+      "l0_metric": "vmaf"
+    },
+    "sz_FP4zyAfM": {
+      "signature": {
+        "size": 25776101,
+        "mtime_ns": 1781971904124101600
+      },
+      "l0_vmaf": 96.254067,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-woman-and-man-walking-on-a-beach-44476": {
+      "signature": {
+        "size": 29095934,
+        "mtime_ns": 1781971880020033000
+      },
+      "l0_vmaf": 94.870536,
+      "l0_metric": "vmaf"
+    },
+    "17e336f3-3c84-403a-a917-3e7ed6986ce3": {
+      "signature": {
+        "size": 148927947,
+        "mtime_ns": 1781970250621671900
+      },
+      "l0_vmaf": 99.684729,
+      "l0_metric": "vmaf"
+    },
+    "68ac5f294ff7f4fbe261db54f57bb47b6972e37a36a257105ee96a9c48b60fd5": {
+      "signature": {
+        "size": 52126353,
+        "mtime_ns": 1781970765328099100
+      },
+      "l0_vmaf": 88.895643,
+      "l0_metric": "vmaf"
+    },
+    "uIq5ECr8DDw": {
+      "signature": {
+        "size": 4873253,
+        "mtime_ns": 1781971916412474200
+      },
+      "l0_vmaf": 99.412396,
+      "l0_metric": "vmaf"
+    },
+    "66e5b6414f396366f5b3efcda22000aacbd45f40f8e5ec0d89ba96c5e1c1a5bb": {
+      "signature": {
+        "size": 7427663,
+        "mtime_ns": 1781970697803442800
+      },
+      "l0_vmaf": 96.507769,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-meadow-in-a-forest-with-a-lake-41395": {
+      "signature": {
+        "size": 145694320,
+        "mtime_ns": 1781971716128900100
+      },
+      "l0_vmaf": 99.988608,
+      "l0_metric": "vmaf"
+    },
+    "68eebdc6c7da2306b8b0b4d5e90566ef964eb107d34881b37254d04a39daad8b": {
+      "signature": {
+        "size": 136367852,
+        "mtime_ns": 1781970812730133500
+      },
+      "l0_vmaf": 99.657028,
+      "l0_metric": "vmaf"
+    },
+    "d198defa8518ea74d456fd5929cfed8df3600e4a85a5d92b60838da5abc75571": {
+      "signature": {
+        "size": 50321904,
+        "mtime_ns": 1781971243098713100
+      },
+      "l0_vmaf": 87.701995,
+      "l0_metric": "vmaf"
+    },
+    "U9950NWWrbY": {
+      "signature": {
+        "size": 26104752,
+        "mtime_ns": 1781971067352594700
+      },
+      "l0_vmaf": 98.092366,
+      "l0_metric": "vmaf"
+    },
+    "35a38dd7cccf62f9b53a08dd7099ce25cad664a56105263474d61bba29aef6c9": {
+      "signature": {
+        "size": 77454428,
+        "mtime_ns": 1781970620773944900
+      },
+      "l0_vmaf": 83.124953,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-sunny-arid-natural-environment-close-to-the-ground-49746": {
+      "signature": {
+        "size": 21984699,
+        "mtime_ns": 1781971749837034900
+      },
+      "l0_vmaf": 98.63243,
+      "l0_metric": "vmaf"
+    },
+    "054fad55262dc93bf5c1b24c2eb236d286e575aba0b5fd387f4b295218619c7e": {
+      "signature": {
+        "size": 78193610,
+        "mtime_ns": 1781969664111409200
+      },
+      "l0_vmaf": 88.476749,
+      "l0_metric": "vmaf"
+    },
+    "91b0b3507619056f482816db46fd90ef61baf8ae6444cda1b734285ed59aebdc": {
+      "signature": {
+        "size": 39381639,
+        "mtime_ns": 1781970822439377600
+      },
+      "l0_vmaf": 98.372157,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-flying-over-a-vegetated-mountain-range-44619": {
+      "signature": {
+        "size": 9975158,
+        "mtime_ns": 1781971509794818100
+      },
+      "l0_vmaf": 97.984035,
+      "l0_metric": "vmaf"
+    },
+    "66be17dd533dc8d736e0cf7a9aa01f14e26d83e96be186e5be548161c0f72743": {
+      "signature": {
+        "size": 59727586,
+        "mtime_ns": 1781970765678168000
+      },
+      "l0_vmaf": 72.478025,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-crystal-clear-emerald-water-in-a-view-from-high-above-50232": {
+      "signature": {
+        "size": 64576649,
+        "mtime_ns": 1781971589656386300
+      },
+      "l0_vmaf": 97.411455,
+      "l0_metric": "vmaf"
+    },
+    "19b066ae-77ed-4930-8d0b-2316cd2b5edd": {
+      "signature": {
+        "size": 37766381,
+        "mtime_ns": 1781970171005926000
+      },
+      "l0_vmaf": 98.370128,
+      "l0_metric": "vmaf"
+    },
+    "237410ebe1762c777aa6b7777edf5f51a376df96ecd568b69324250e137b9336": {
+      "signature": {
+        "size": 53969890,
+        "mtime_ns": 1781970455994627800
+      },
+      "l0_vmaf": 85.541215,
+      "l0_metric": "vmaf"
+    },
+    "f11bea403fec4609206f93adf316b433829eb4e77e3f70fac8a3dcbfdeb1efb8": {
+      "signature": {
+        "size": 30022727,
+        "mtime_ns": 1781971315046691700
+      },
+      "l0_vmaf": 90.959101,
+      "l0_metric": "vmaf"
+    },
+    "38c3e4956d8f65e45e4fb780690ca48c454c9e732e796dd99c5cd81dc5c3c284": {
+      "signature": {
+        "size": 29761756,
+        "mtime_ns": 1781970590959203200
+      },
+      "l0_vmaf": 89.62633,
+      "l0_metric": "vmaf"
+    },
+    "ce81c769bd38190cd706045cf72ee9016cf65d0a2d9be0b46ad61fb54b78fd7d": {
+      "signature": {
+        "size": 83727036,
+        "mtime_ns": 1781971322027402400
+      },
+      "l0_vmaf": 84.592408,
+      "l0_metric": "vmaf"
+    },
+    "-h5KF2SffqI-Scene-011": {
+      "signature": {
+        "size": 700279,
+        "mtime_ns": 1781969326436813400
+      },
+      "l0_vmaf": 98.455245,
+      "l0_metric": "vmaf"
+    },
+    "CUkaBH98k-8": {
+      "signature": {
+        "size": 43967968,
+        "mtime_ns": 1781970976041516700
+      },
+      "l0_vmaf": 98.942988,
+      "l0_metric": "vmaf"
+    },
+    "GgCbZwulfHg": {
+      "signature": {
+        "size": 33143727,
+        "mtime_ns": 1781971003955960000
+      },
+      "l0_vmaf": 98.486427,
+      "l0_metric": "vmaf"
+    },
+    "11b8d1e2-17e5-414a-aede-365d6cc652e1": {
+      "signature": {
+        "size": 75737197,
+        "mtime_ns": 1781970016853882800
+      },
+      "l0_vmaf": 98.362428,
+      "l0_metric": "vmaf"
+    },
+    "01306602d4b6f5fde148caa49aa8c666f54858e8e9bfb7bbd63740183567f30f": {
+      "signature": {
+        "size": 13341640,
+        "mtime_ns": 1781969348278068600
+      },
+      "l0_vmaf": 89.953872,
+      "l0_metric": "vmaf"
+    },
+    "8dd293a904dfa5add1af828db8f9d9cb5e0da0aa8f1da8549a24172d6d6e360a": {
+      "signature": {
+        "size": 63336448,
+        "mtime_ns": 1781970859690001000
+      },
+      "l0_vmaf": 86.71208,
+      "l0_metric": "vmaf"
+    },
+    "x5g5-QEsI1U": {
+      "signature": {
+        "size": 23126769,
+        "mtime_ns": 1781971942261220500
+      },
+      "l0_vmaf": 95.016881,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-general-aerial-view-of-a-paradisiacal-estuary-50220": {
+      "signature": {
+        "size": 8291855,
+        "mtime_ns": 1781971541709729100
+      },
+      "l0_vmaf": 94.301256,
+      "l0_metric": "vmaf"
+    },
+    "25b71844809489fe3043d9caef6c732a2fc0808b68eba737c5dc4ccf4c8c2985": {
+      "signature": {
+        "size": 3122699,
+        "mtime_ns": 1781970381756001200
+      },
+      "l0_vmaf": 93.861858,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-raining-in-a-cloud-forest-full-of-tall-trees-22728": {
+      "signature": {
+        "size": 17742661,
+        "mtime_ns": 1781971673384399800
+      },
+      "l0_vmaf": 93.716679,
+      "l0_metric": "vmaf"
+    },
+    "mixkit-natural-landscape-with-mist-in-a-shot-from-above-49745": {
+      "signature": {
+        "size": 7720815,
+        "mtime_ns": 1781971614304172500
+      },
+      "l0_vmaf": 93.61218,
+      "l0_metric": "vmaf"
+    },
+    "sfsRaoNRz3c": {
+      "signature": {
+        "size": 23021014,
+        "mtime_ns": 1781971942610094000
+      },
+      "l0_vmaf": 97.574528,
+      "l0_metric": "vmaf"
+    },
+    "1zIRkT7d_KQ": {
+      "signature": {
+        "size": 29693762,
+        "mtime_ns": 1781970409726251400
+      },
+      "l0_vmaf": 99.940705,
+      "l0_metric": "vmaf"
+    },
+    "0386e502-b034-4cb3-ab3e-f44c154f18dc": {
+      "signature": {
+        "size": 69042969,
+        "mtime_ns": 1781969527606289100
+      },
+      "l0_vmaf": 98.631653,
+      "l0_metric": "vmaf"
+    },
+    "9b79c68c2f1d4d4cb5b20b38e5baeb84f95e6220b2bb1721f2af77a5b644e927": {
+      "signature": {
+        "size": 23329488,
+        "mtime_ns": 1781970804819371700
+      },
+      "l0_vmaf": 89.013852,
+      "l0_metric": "vmaf"
+    },
+    "0615b7eb8c800953636a8138c9baff53de90c2e36089c6868cd64c4c999a1988": {
+      "signature": {
+        "size": 29706819,
+        "mtime_ns": 1781969605673817600
+      },
+      "l0_vmaf": 90.796259,
+      "l0_metric": "vmaf"
+    },
+    "1736779465c9a72753dee6a80d37dd15f7da2e748c5fdfe6f1ce67f8f900c590": {
+      "signature": {
+        "size": 46106143,
+        "mtime_ns": 1781970158005145700
+      },
+      "l0_vmaf": 86.760572,
+      "l0_metric": "vmaf"
+    },
+    "17d79cf8-1924-4566-b8a2-54e41f14b5ea": {
+      "signature": {
+        "size": 174915813,
+        "mtime_ns": 1781970269524213500
+      },
+      "l0_vmaf": 99.94284,
+      "l0_metric": "vmaf"
+    },
+    "6cac71cbab111ff84a509293f871b3dee38612b44a1a7333e193ff172e7ee1a0": {
+      "signature": {
+        "size": 144026964,
+        "mtime_ns": 1781970859911614500
+      },
+      "l0_vmaf": 76.087993,
+      "l0_metric": "vmaf"
+    },
+    "back_to_future": {
+      "signature": {
+        "size": 18038490,
+        "mtime_ns": 1781971113469350600
+      },
+      "l0_vmaf": 98.036438,
+      "l0_metric": "vmaf"
+    },
+    "beverly_hills_cop": {
+      "signature": {
+        "size": 9369988,
+        "mtime_ns": 1781971123234461200
+      },
+      "l0_vmaf": 96.988295,
+      "l0_metric": "vmaf"
+    },
+    "68e06da25f5af82aad395745b1fcb744f60fa77d3362fe2b5d7e14dcf7a7a330": {
+      "signature": {
+        "size": 33123066,
+        "mtime_ns": 1781970739329689200
+      },
+      "l0_vmaf": 91.062199,
+      "l0_metric": "vmaf"
+    },
+    "060f7224ed71026d268da9b587929bec542b13b64aecc31c3044353ca85f4f37": {
+      "signature": {
+        "size": 65076501,
+        "mtime_ns": 1781969757560513200
+      },
+      "l0_vmaf": 90.774478,
+      "l0_metric": "vmaf"
+    },
+    "12_angry_men": {
+      "signature": {
+        "size": 18904529,
+        "mtime_ns": 1781969952756805800
+      },
+      "l0_vmaf": 96.585527,
+      "l0_metric": "vmaf"
+    },
+    "atomic_blonde": {
+      "signature": {
+        "size": 9376941,
+        "mtime_ns": 1781971093971309900
+      },
+      "l0_vmaf": 96.920628,
+      "l0_metric": "vmaf"
+    },
+    "2952e10acfd95bf543fba887f350fcdf9d499878b5336dd550355f2014672511": {
+      "signature": {
+        "size": 66345518,
+        "mtime_ns": 1781970525837207800
+      },
+      "l0_vmaf": 91.044855,
+      "l0_metric": "vmaf"
+    },
+    "10_cloverfeild_lane": {
+      "signature": {
+        "size": 18689237,
+        "mtime_ns": 1781969832597120800
+      },
+      "l0_vmaf": 97.778991,
+      "l0_metric": "vmaf"
+    },
+    "the_divergent": {
+      "signature": {
+        "size": 63750462,
+        "mtime_ns": 1781971967977632000
+      },
+      "l0_vmaf": 98.936612,
+      "l0_metric": "vmaf"
+    }
+  }
+}

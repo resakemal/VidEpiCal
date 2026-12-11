@@ -1,6 +1,6 @@
 """
 export_annotations.py — pull the `annotations` table back out into a CSV
-compatible with compute_full_dimensions.py.
+compatible with src/evaluation/compute_dimensions.py and notebooks/evaluate_videpical.ipynb.
 
 Columns:
     clip_name, level, stage, base_caption, human_caption

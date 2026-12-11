@@ -1,0 +1,29 @@
+# VidEpiCal Dependencies
+# ======================
+# Core data & statistical analysis
+numpy>=1.26
+pandas>=2.2
+scipy>=1.12
+matplotlib>=3.8
+tqdm>=4.66
+nltk>=3.8
+
+# Video processing & visual complexity
+opencv-python>=4.9
+Pillow>=10.0
+
+# Model APIs & cloud GPU deployment
+google-genai>=1.0
+openai>=1.30
+modal>=0.64
+
+# Evaluation & notebooks
+jupyter>=1.0
+ipykernel>=6.29
+
+# Optional: local GPU inference / local MiniCheck fallback
+# torch>=2.2
+# torchvision>=0.17
+# transformers>=4.49
+# qwen-vl-utils>=0.0.8
+# minicheck

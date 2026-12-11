@@ -71,11 +71,11 @@
    ```
    `--data-root` is the local directory the relative paths inside those two
    files resolve against (they use Windows-style relative paths like
-   `argus_data\videos\X.mp4` and `exp_1\degraded\L1\X.mp4` — the script
+   `argus_data\videos\X.mp4` and `data/degraded_videos/L1/X.mp4` — the script
    normalizes separators and joins them onto `--data-root`).
    `manifest.json`'s `level` field is already `L1`/`L2`/`L3` (from
-   `video_degrade_v3.py --mode actual`), so no P0→L0 remapping happens here
-   — `assign_clips.py`'s filter step just passes these through unchanged.
+   `src/pipeline/video_degrade.py --mode actual`), so no P0→L0 remapping happens here
+   — `assign_round1.py` and `assign_round2.py` consume these levels directly.
 
    If `clip_table_cache.csv` covers your full corpus but `manifest.json`
    only has degraded versions for a subset (common — check by comparing row
@@ -116,7 +116,7 @@
        --manifest-in clips_manifest_no_urls.csv \
        --manifest-out clips_manifest.csv
    ```
-   `assign_clips.py` still handles the P0/P5/P7/P9 → L0-L3 filtering and
+   `assign_round1.py` and `assign_round2.py` handle the L0–L3 assignment and
    relabeling for this path — nothing changes there. Per-clip VMAF isn't
    tracked in the schema — quality target is assumed fixed per level
    (L0=90, L1=60, L2=40, L3=20), shown to annotators as a nominal label
@@ -178,16 +178,6 @@ exclusions are skipped and reported by `assign_round2.py` — widen the
 annotator pool or lower `--round1-overlap-group-size` if this happens
 often.
 
-<details>
-<summary>Older single-round script (assign_clips.py) — deprecated for multi-annotator use</summary>
-
-`assign_clips.py` keeps a clip's full L0-L3 chain with one annotator, which
-means the same person who wrote L0 also writes the degraded levels — they've
-already seen the clean video, which is a known contamination risk. It's
-kept only for solo/small-team use where that's acceptable. Use
-`assign_round1.py` + `assign_round2.py` above for multi-annotator setups.
-</details>
-
 ## 4. Deploy the app
 1. Push this folder to a GitHub repo.
 2. On share.streamlit.io, create a new app pointing at `app.py`.
@@ -231,7 +221,7 @@ python export_annotations.py --out annotations.csv
 ```
 Writes `clip_name, level, stage, base_caption, human_caption`, plus
 `annotator_name`, `is_overlap_subset`, and `submitted_at` appended at the
-end — `compute_full_dimensions.py` shouldn't need any changes if it reads
+end — `src/evaluation/compute_dimensions.py` and `notebooks/evaluate_videpical.ipynb` read
 columns by name. `base_caption` is reconstructed at export time (L0's own
 GT caption for L0 rows; the clip's L0 human_caption for L1-L3 rows), since
 it isn't stored redundantly on every annotation row. Hedge/claim counts and
@@ -243,7 +233,7 @@ Run this periodically during annotation (e.g. weekly) to check progress
 against your pipeline, not just at the end.
 
 ## Notes
-- Re-running `assign_clips.py` is safe (idempotent) if you add more clips later
+- Re-running `assign_round1.py` / `assign_round2.py` is safe (idempotent) if you add more clips later
   — existing assignments/annotations aren't touched (`ON CONFLICT DO NOTHING`
   / `DO UPDATE` on the relevant fields only).
 - If you need to reshuffle who's assigned what before annotation starts,

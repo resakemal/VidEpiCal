@@ -1,0 +1,21 @@
+\begin{table}
+\caption{Epistemic Calibration Score by model and intervention (mean ± SD across clips).}
+\label{tab:ecs_summary}
+\begin{tabular}{llrr}
+\toprule
+ &  & mean & sd \\
+model & intervention &  &  \\
+\midrule
+\multirow[t]{4}{*}{gemini_3.1_flash_lite} & baseline & 0.797 & 0.101 \\
+ & prompt_agnostic_notice & 0.782 & 0.131 \\
+ & prompt_ordinal_label & 0.778 & 0.141 \\
+ & prompt_vcap & 0.782 & 0.146 \\
+\cline{1-4}
+\multirow[t]{4}{*}{qwen3_vl_8b} & baseline & 0.707 & 0.278 \\
+ & prompt_agnostic_notice & 0.702 & 0.221 \\
+ & prompt_ordinal_label & 0.719 & 0.212 \\
+ & prompt_vcap & 0.737 & 0.197 \\
+\cline{1-4}
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,1 +1,42 @@
-*.csv
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.json.key
+*credentials*.json
+.streamlit/secrets.toml
+annotation_app/.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw / degraded videos & large temporary files
+data/raw_videos/
+data/degraded_videos/
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+
+# Pipeline checkpoints & debug dumps
+*.checkpoint.jsonl
+*.tmp
+*.log
+
+# OS & editor junk
+.DS_Store
+__MACOSX/
+._*
+Thumbs.db
+.vscode/
+.idea/

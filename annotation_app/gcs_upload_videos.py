@@ -1,6 +1,6 @@
 """
 gcs_upload_videos.py — upload local clip files to a GCS bucket and fill in
-the manifest's video_url column, so assign_clips.py can consume it unchanged.
+the manifest's video_url column, so assign_round1.py and assign_round2.py can consume it unchanged.
 
 Three ways to supply the manifest:
 
@@ -10,11 +10,11 @@ Three ways to supply the manifest:
                                               l0_vmaf, human_caption, ...)
        --manifest-json  manifest.json       (L1-L3 degraded records, already
                                               labeled L1/L2/L3 by
-                                              video_degrade_v3.py --mode actual)
+                                              src/pipeline/video_degrade.py --mode actual)
        --data-root   local directory the relative paths inside those two
                      files are resolved against (video_path / output fields
                      use Windows-style relative paths, e.g.
-                     "argus_data\\videos\\X.mp4", "exp_1\\degraded\\L1\\X.mp4")
+                     "argus_data\\videos\\X.mp4", "data/degraded_videos/L1/X.mp4")
 
   B) A pre-built manifest CSV:
        --video-dir   directory of local videos named "{clip_name}_{level}.mp4"
@@ -166,11 +166,11 @@ def build_manifest_from_folder(video_root: str, captions_path: str):
 
 def build_manifest_from_sources(clip_table_path: str, manifest_json_path: str,
                                  only_degraded_clips: bool = False):
-    """Builds manifest rows (matching the same schema assign_clips.py
+    """Builds manifest rows (matching the same schema assign_round1.py / assign_round2.py
     expects) directly from clip_table_cache.csv (L0 base videos + GT
     captions) and manifest.json (L1-L3 degraded records). Each row also
     carries a 'local_path' field (relative, forward-slash-normalized) used
-    to locate the file for upload — assign_clips.py ignores this extra
+    to locate the file for upload — assign_round1.py / assign_round2.py ignore this extra
     column since it only reads named fields it needs.
 
     If only_degraded_clips=True, L0 rows are restricted to clip_names that
@@ -306,7 +306,7 @@ def main():
 
     print(f"Uploaded {uploaded} video(s), skipped {skipped} missing file(s).")
     print(f"Wrote manifest with video_url filled in: {args.manifest_out}")
-    print("Next: python assign_clips.py --manifest " + args.manifest_out)
+    print("Next: python assign_round1.py --manifest " + args.manifest_out)
 
 
 if __name__ == "__main__":

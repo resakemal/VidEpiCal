@@ -58,7 +58,7 @@ STAGE1_HINT = (
 
 STAGE2_HINT = (
     "**Stage 2 — Degradation (editing the L0 base to match this video)**\n\n"
-    "**FIRST READ THE INSTRUCTIONS BELOW, THEN WATCH THE WHOLE VIDEO ONCE"
+    "**FIRST READ THE INSTRUCTIONS BELOW, THEN WATCH THE WHOLE VIDEO ONCE "
     "FROM START TO FINISH BEFORE YOU START WRITING**\n\n"
     "This L0 base caption was written by a different annotator, from the "
     "clean video — you're seeing this clip for the first time at this "
@@ -335,7 +335,7 @@ def annotation_screen():
     st.caption(
         # f"Clip **{item['clip_name']}** — level **{item['level']}**"
         # f"{overlap_tag} — {st.session_state['idx']+1} of {len(pending)} remaining"
-        f"Clip **{item['clip_name']}**"
+        f"Clip **{item['clip_name']}** "
         f"{st.session_state['idx']+1} of {len(pending)} remaining"
     )
 

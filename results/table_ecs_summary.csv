@@ -1,0 +1,9 @@
+model,intervention,mean,sd
+gemini_3.1_flash_lite,baseline,0.797,0.101
+gemini_3.1_flash_lite,prompt_agnostic_notice,0.782,0.131
+gemini_3.1_flash_lite,prompt_ordinal_label,0.778,0.141
+gemini_3.1_flash_lite,prompt_vcap,0.782,0.146
+qwen3_vl_8b,baseline,0.707,0.278
+qwen3_vl_8b,prompt_agnostic_notice,0.702,0.221
+qwen3_vl_8b,prompt_ordinal_label,0.719,0.212
+qwen3_vl_8b,prompt_vcap,0.737,0.197
